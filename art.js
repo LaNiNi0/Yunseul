@@ -6,7 +6,7 @@ function scenery(n) {
  function rect(a,b,d,e,f){x.fillStyle=f;x.fillRect(a,b,d,e)}
  function dot(a,b,d,f,z=d){x.fillStyle=f;x.beginPath();x.ellipse(a,b,d,z,0,0,7);x.fill()}
  function path(p,f){x.fillStyle=f;x.fill(new Path2D(p))}
- const Y=n?416:393, dusk=[2,5,8].includes(n), night=n===6, school=[1,4,7].includes(n)
+ const Y=n?416:393, dusk=[2,5,8,10,11,12].includes(n), night=n===6, school=[1,4,7].includes(n)
  rect(0,0,w,Y,grad(0,night?'#152657':dusk?'#668ec7':'#52b8ec',night?'#a591bc':dusk?'#ffce9c':'#e1fbfe',Y))
  if(dusk)dot(680,336,44,'#fff6ca')
  for(let i=0;i<23;i++){
@@ -46,6 +46,20 @@ function scenery(n) {
  if(n===5){for(let i=0;i<44;i++){let a=r()*w,b=300+r()*160;rect(a,b,42,550-b,'#323957');for(let j=0;j<14;j++)rect(a+5+r()*30,b+5+r()*80,4,5,'#ffcd7f')}}
  if(n===7||n===8)for(let i=0;i<1000;i++)dot(r()*w,r()*h,r()*4,'#ffffffbe')
  for(let i=0;i<7;i++){x.save();x.translate(w*.58+r()*w*.3,55+r()*154);let s=.24+r()*.5;x.scale(s,s);path('M-34 0Q-14 -6 0 6Q10 -9 35 -8Q10 -4 0 13Q-14 0 -34 0',n?'#365e84':'white');x.restore()}
+ if(n>=9){
+  const count=n===9?18:n===10?5:4
+  for(let j=0;j<count;j++){
+   const a=75+810*j/(count-1),b=440+Math.sin(j*41)*20,scale=n===9?.55:1.25
+   x.save();x.translate(a,b);x.scale(scale,scale)
+   const turn=n===11&&j===3,coat=['#243852','#35435d','#29344c'][j%3]
+   path('M-66 260L-58 80Q-54 46 -21 42L20 42Q60 48 63 84L70 260Z',coat)
+   rect(-14,15,28,38,'#d89873');dot(0,0,36,'#1d263c',43)
+   if(turn){dot(-10,4,31,'#f7bb8e',36);dot(-22,1,3,'#34283a');dot(-39,1,2,'#34283a');rect(-28,19,8,2,'#9a6256');dot(0,-24,36,'#1d263c',20)}
+   path('M-26 43L0 53L27 43L11 70L0 58L-13 70Z','#f9f8ef')
+   if(n===9)rect(-65,158,130,400,coat)
+   x.restore()
+  }
+ }
  let data=x.getImageData(0,0,w,h),p=data.data
  for(let i=0;i<p.length;i+=4){let t=(r()-.5)*13;p[i]+=t;p[i+1]+=t;p[i+2]+=t}
  x.putImageData(data,0,0);return c.toDataURL('image/jpeg',.91)
