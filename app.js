@@ -133,7 +133,7 @@ function home(){return `<div class="wrap home">
 
 function render(){
  let page=location.hash.slice(1)
- const views={home,about:()=>`<div class="split"><img class="print" src="${art(1)}" alt="해온의 봄"><div><h2>우리가 잊어버릴지도 모르는 순간들을 위하여.</h2><p>안녕하세요! 해온고등학교 사진부 윤슬입니다.</p><p>윤슬은 사진을 좋아하는 학생들이 모여 교정의 풍경부터 학교 행사, 친구들과 함께하는 일상까지 각자의 시선으로 기록하는 동아리입니다.</p><p>함께 출사를 다니고 서로의 사진을 나누며, 우리가 담은 순간들을 사진전과 사진집으로 남기고 있습니다.</p><a class="chip" href="#gallery">갤러리 둘러보기 →</a></div></div>`,members,gallery,archive:()=>'<div class="grid">'+fmt(books,(_,i)=>btn(cover(7-i),'book('+(7-i)+')','tile'))+'</div>',store,notice:()=>list(true),board:()=>list(),calendar}
+ const views={home,about:()=>`<div class="split about-intro"><img class="print clubroom-photo" src="assets/clubroom-yunseul.webp" alt="바다가 보이는 윤슬 동아리실 전경" width="2048" height="682"><div><h2>우리가 잊어버릴지도 모르는 순간들을 위하여.</h2><p>안녕하세요! 해온고등학교 사진부 윤슬입니다.</p><p>윤슬은 사진을 좋아하는 학생들이 모여 교정의 풍경부터 학교 행사, 친구들과 함께하는 일상까지 각자의 시선으로 기록하는 동아리입니다.</p><p>함께 출사를 다니고 서로의 사진을 나누며, 우리가 담은 순간들을 사진전과 사진집으로 남기고 있습니다.</p><a class="chip" href="#gallery">갤러리 둘러보기 →</a></div></div>`,members,gallery,archive:()=>'<div class="grid">'+fmt(books,(_,i)=>btn(cover(7-i),'book('+(7-i)+')','tile'))+'</div>',store,notice:()=>list(true),board:()=>list(),calendar}
  if(!Object.hasOwn(views,page))page='home'
  $('nav').innerHTML=fmt(Object.keys(nav),k=>`<a class="${page===k?'active':''}" ${page===k?'aria-current="page"':''} href="#${k}">${nav[k]}</a>`)
  $('nav').classList.remove('show');$('#menu').setAttribute('aria-expanded','false')
