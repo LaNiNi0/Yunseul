@@ -5,8 +5,8 @@ const [A,B,C,D]=names
 const keys=['상견례프리패스 유죄인간 인간반장 전생에물개','말수절약형 축구에진심 인간삼각대 우리애착해요','천재개발자 분위기메이커 승부욕없음 아무튼없음','항상절전모드 미모는열일중 데이터수집중 해온에온걸환영해','프로필제출좀 제발 읽씹금지 기다릴게','윤슬의실세 추진력만렙 우리들의대장 충성충성','카메라의아버지 장비에진심 평소엔천사 가끔무서움','자기애만렙 '+(female?'오늘도잘생김':'오늘도예쁨')+' 연애는언제쯤 본인요청','걸어다니는기자단 카메라덕후 사모부성덕 정보력무엇']
 const bio=[
 ['10.10',female?171:189,'수영','바다와 탁 트인 풍경','불공평한 일','좋은 풍경 있으면 알려 줘. 같이 보러 가게.'],
-['07.17',female?166:187,'축구','자연스러운 표정','억지로 웃는 사진','인간삼각대 지워라.'],
-['04.05',female?158:185,'코딩','이기는 거','지는 거','홈페이지 오류 제보 환영. 새벽 세 시 이후에는 자고 있을 수도 있음.'],
+['07.17',female?166:186,'축구','자연스러운 표정','억지로 웃는 사진','인간삼각대 지워라.'],
+['04.05',female?158:187,'코딩','이기는 거','지는 거','홈페이지 오류 제보 환영. 새벽 세 시 이후에는 자고 있을 수도 있음.'],
 ['12.31',female?173:192,'낮잠','아이들','시험 문제 풀기','이거 꼭 써야 돼?'],
 ['미등록','','미등록','미등록','미등록','작성된 내용이 없습니다.\n\n관리자 메시지   야…… 너만 보내면 된다니까?'],
 [,,,,,'연애는 자유야. 헤어졌다고 동아리 빠지지만 마.'],
@@ -15,7 +15,7 @@ const bio=[
 [,,,,,'저 진짜 윤슬 들어온 거 맞죠?!']]
 const schedule=[
 ['3월','02 개학 · 전학생 전입','05 학급 임원 선출','08–12 부원 모집','15 합격자 발표','17 첫 정기 모임','24 학력평가','27 출사 · 개항장과 자유공원'],
-['4월','09 에버랜드 봄 소풍','27–30 중간고사'],['5월','14 체육한마당','22 출사 · 영종도 해변','28 축구 결승'],['6월','초순 학력평가 예정','29–7.2 기말고사'],['7월','16 방학식','17–8.16 여름방학'],['8월','17 개학','25 학력평가 예정','31–9.3 제주도 수학여행'],['9월','11 출사 · 송도 센트럴파크','14–16 추석 연휴','28–10.1 중간고사'],['10월','19 학력평가 예정','29 해온제 · 즉석사진 부스'],['11월','18 수능 · 고2 휴업','20 출사 · 월미도와 인천항'],['12월','07–10 기말고사','22–24 사진전 · 사진집 발간','31 방학식'],['2028년 1월','01–30 겨울방학','31 개학'],['2월','04 종업식']]
+['4월','09 에버랜드 봄 소풍','27–30 중간고사'],['5월','14 체육대회 · 축구·농구 결승','22 출사 · 영종도 해변'],['6월','09 학력평가','29–7.2 기말고사'],['7월','16 방학식','17–8.16 여름방학'],['8월','17 개학','25 학력평가 예정','31–9.3 제주도 수학여행'],['9월','11 출사 · 송도 센트럴파크','14–16 추석 연휴','28–10.1 중간고사'],['10월','19 학력평가 예정','29 해온제 부스 설치','30 해온제 · 즉석사진 부스'],['11월','01 재량휴업','18 수능 · 고2 휴업','20 출사 · 월미도와 인천항'],['12월','07–10 기말고사','22–24 사진전 · 사진집 발간','31 방학식'],['2028년 1월','01–30 겨울방학','31 개학'],['2월','04 종업식']]
 const books=['해온의 사계','청춘, 우리','윤슬이 담은 해온','해온의 자취','한 해의 온도','해온, 그해의 기록','어제의 우리','우리의 계절']
 const shots=[
 [1,'봄이 한 발 먼저','27.03.16',0,'학교생활','별관 쪽은 벌써 분홍빛.'],
@@ -44,7 +44,7 @@ const posts=[
 ['부원 단독 사진은 구매 못 하나요?','03.15','진지하게 궁금합니다.',[[C,'다섯 명 중 네 명이 반대했습니다.'],['익명','한 명은 누군데요?'],[C,'저요.']]],
 ['카메라 꼭 있어야 하나요?','03.08','입문자도 받아주시나요?',[['남도현','당연하지. 부실에 공용 카메라 있어.']]]]
 const notices=[['새로운 계절을 함께할 여섯 명의 부원을 소개합니다!','03.15','1학년 신다온, 윤하람 외 세 명과 2학년 류해담의 합류를 환영합니다.\n\n3월 17일 수요일 6교시, 별관 최상층 사진부실에서 만나요. 카메라는 없어도 됩니다. 간식은 가져오셔도 됩니다.'],['2027학년도 윤슬 활동 일정','03.05','격주 수요일 6–7교시 정기 모임. 시험과 학교 행사가 우선이며 출사 일정은 날씨에 따라 변경될 수 있습니다.'],['신입생 및 2학년 추가 모집 마감','03.12','3월 8–12일 지원서 및 면접 접수 마감. 1학년 5명, 2학년 결원 1명. 촬영 경험과 장비 소유 여부는 무관합니다.']]
-const nav={home:'홈',about:'윤슬 소개',members:'부원 소개',gallery:'사진첩',archive:'연간사진집',store:'인화 신청',notice:'공지사항',board:'자유게시판'}
+const nav={home:'홈',about:'윤슬 소개',members:'부원 소개',gallery:'갤러리',archive:'연간사진집',store:'인화 신청',notice:'공지사항',board:'자유게시판'}
 const fmt=(s,f)=>s.map(f).join(''), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const btn=(label,act,cl='chip')=>`<button type="button" class="${cl}" onclick="${act}">${label}</button>`
 const ring=i=>`<button class="ring" aria-label="기록 확인" onclick="record(${i})">◎</button>`
@@ -59,7 +59,7 @@ $('#edition').textContent=female?'♀ 여성판':'♂ 남성판'
 $('#edition').title='등장인물 버전 전환'
 $('#edition').onclick=()=>location.search=female?'?cast=m':'?cast=f'
 $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('nav').classList.toggle('show'))
-$('#foot').innerHTML=`<b>윤슬　·　해온고등학교 사진부</b><br>인천광역시 중구　별관 최상층<br>지도교사 오혜진　 부장 서지우　 부부장 남도현<br>홈페이지 제작 및 관리 ${btn(C,'member(2)','')}<br>홈페이지 이용 중 발생한 오류는 관리자에게 알려주세요. ${ring(4)}<br>© 2027 YUNSEUL. All rights reserved.`
+$('#foot').innerHTML=`<b>윤슬　·　해온고등학교 사진부</b><br>인천광역시 중구　별관 최상층<br>지도교사 오혜진　 부장 서지우　 부부장 ${B}　 장비 담당 남도현<br>홈페이지 관리 ${btn(C,'member(2)','')}<br>홈페이지 이용 중 발생한 오류는 관리자에게 알려주세요. ${ring(4)}<br>© 2027 YUNSEUL. All rights reserved.`
 function record(i){
  const info=['초등학교 때부터 함께한 소꿉친구. 둘 다 전생을 기억한다. 이번 생에 처음 만났다.<hr>봄　아랍인 남성<br>여름　조선의 독립을 도운 일본인 여성', '같은 반, 같은 사진부. 당신의 봄생 연인.<hr>봄　줄리언 베일 · 영국인 바이올리니스트<br>그때의 당신을 기억하지 못한다.', '사진부 친구이자 '+A+'의 절친.<hr>이전 기록이 없습니다.', '보름 전 전학 온 같은 반 친구.<hr>PREVIOUS LIFE　[ DATA UNAVAILABLE ]<p id="fail">기록을 불러올 수 없습니다.</p>'+btn('RETRY',"document.getElementById('fail').textContent='정보가 부족합니다.'"), '해온고 2학년 · 윤슬 부원<hr>봄　1930년 해외여행 중 요트가 전복됐다. 선체에 갇힌 당신은 익사했다. 살아남은 연인 줄리언 베일. 이번 생에서 그의 이름은 '+B+'.<hr>여름　처음으로 지난 생을 기억해 냈다. 각성의 계기는 직접 정할 수 있다.<hr>가을　현재 기록 중…<br>이름과 성별, 외모, 성격, 다른 전생의 세부 이야기와 지금의 감정은 당신의 몫이다.']
  pop(`<b>◎　SYSTEM ERROR</b><hr>${i===4?'YOUR SOUL RECORD':names[i]}<br>SEASON　${['가을','여름','봄','겨울','가을'][i]}　/　혼륜 ${[3,2,1,4,3][i]}겹<br>MEMORY　${['ACTIVE','INACTIVE','N/A','UNKNOWN','ACTIVE'][i]}<hr>${info[i]}`,true)
@@ -69,7 +69,7 @@ function member(i){
  const [day,cm,hobby,like,dislike,note]=bio[i]
  pop(`<small>MEMBER　0${i+1}</small><h2>${names[i]}</h2>${portrait(i)}${i===4?'프로필 사진을 등록해 주세요.':''}<p class="tag">#${keys[i].replaceAll(' ','　#')}</p>${day?`생일　${day}　 키　${cm?cm+'cm':'미등록'}<br>취미　${hobby}<br>좋아하는 것　${like}<br>싫어하는 것　${dislike}`:''}<div class="note">${note}</div><div class="spread">${btn('개인 갤러리 ↗','byMember('+i+')')}${i<5?ring(i):''}</div>`)
 }
-function members(){return fmt([[0,1,2,3,4],[5,6],[7,8]],(ids,j)=>`<section><h2>${[2,3,1][j]}학년</h2><div class="grid">${fmt(ids,i=>btn(portrait(i)+'<b>'+names[i]+'</b> '+(['반장','', '홈페이지 관리자','NEW','프로필 대기','부장','부부장','NEW','NEW'][i])+'<span class="tag">#'+keys[i].split(' ').slice(0,2).join(' #')+'</span>','member('+i+')','tile'))}</div></section>`)}
+function members(){return fmt([[0,1,2,3,4],[5,6],[7,8]],(ids,j)=>`<section><h2>${[2,3,1][j]}학년</h2><div class="grid">${fmt(ids,i=>btn(portrait(i)+'<b>'+names[i]+'</b> '+(['반장','부부장', '홈페이지 관리자','NEW','프로필 대기','부장','장비 담당','NEW','NEW'][i])+'<span class="tag">#'+keys[i].split(' ').slice(0,2).join(' #')+'</span>','member('+i+')','tile'))}</div></section>`)}
 let db={},key='yunseul-'+female
 try{db=JSON.parse(localStorage.getItem(key))||{}}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{alert('브라우저 저장이 제한되어 이번 화면에서만 유지됩니다.')}}
@@ -124,16 +124,23 @@ function store(){
  <section><h2>내 신청서</h2><p class="hint">모의 신청과 취소는 이 브라우저의 인화 수량에만 반영됩니다. 실제 결제는 없습니다.</p>${fmt(db.orders||[],(t,i)=>`<div class="spread">${esc(t)}${btn('취소','db.orders.splice('+i+',1);save();render()')}</div>`)}</section>`}
 function calendar(){return `<div class="grid">${fmt(schedule,([m,...events],j)=>`<div class="month"><b>${m}</b>${fmt(events,(v,i)=>`<p class="${!j&&i<4?'past':''}">${v}</p>`)}</div>`)}</div>`}
 const heading=(name,link)=>`<div class="spread"><h2>${name}</h2><a href="#${link}">전체 보기　↗</a></div>`
-function home(){return `<div class="hero" style="background-image:url(${art(0)})">${fmt(Array.from({length:36}),(_,i)=>`<i class="glint" style="left:${50+i*47%49}%;top:${49+i*29%50}%;width:${10+i%4*6}px;height:30px;animation-delay:-${i*.71}s"></i>`)}<div class="wrap"><b>해온고등학교 사진부　 /　 INCHEON</b><h1>YUNSEUL</h1><p>빛이 머물다 가는 순간을 기록합니다.</p><a href="#members">부원 소개　 ↗</a></div></div><div class="wrap"><button class="announce" onclick="post(0,true)"><b>NOTICE</b>${notices[0][0]}<span>2027.03.15</span>↗</button><section>${heading('최근 사진','gallery')}${tiles([0,1,2,3])}</section><section class="split"><div>${heading('3월 일정','calendar')}${fmt(schedule[0].slice(5),s=>`<div class="line"><small>03.${s.slice(0,2)}</small>${s.slice(3)}</div>`)}</div><div>${heading('인기 게시글','board')}${list(false,3)}</div></section></div>`}
+function home(){return `<div class="wrap home">
+ <div class="hero"><img src="assets/hero-yunseul.png" alt="윤슬, 해온고등학교 사진부 — YUNSEUL / PHOTO CLUB. 햇빛에 반짝이는 푸른 바다" width="1800" height="420" fetchpriority="high"></div>
+ <button class="announce" onclick="post(0,true)"><b>공지</b><strong>${notices[0][0]}</strong><time datetime="2027-03-15">2027.03.15</time><span class="arrow" aria-hidden="true">›</span></button>
+ <section>${heading('최근 사진','gallery')}${tiles(recent.slice(0,4))}</section>
+ <section class="split"><div class="panel">${heading('3월 일정','calendar')}${fmt(schedule[0].slice(5),s=>`<div class="line"><small>03.${s.slice(0,2)}</small>${s.slice(3)}</div>`)}</div><div class="panel">${heading('자유게시판','board')}${list(false,3)}</div></section>
+ </div>`}
+
 function render(){
  let page=location.hash.slice(1)
  const views={home,about:()=>`<div class="split"><img class="print" src="${art(1)}" alt="해온의 봄"><div><h2>우리가 잊어버릴지도 모르는 순간들을 위하여.</h2><p>인천의 바다가 내려다보이는 별관 꼭대기, 윤슬은 해온고의 일상을 사진으로 남기는 동아리입니다. 2020년부터 온라인에 연간사진집 표지를 모아 왔어요.</p><p>격주 수요일 6–7교시 · 학년별 5명<br>학기마다 두 번의 출사와 연말 사진전<br>올해의 연간사진집 《우리의 계절》</p><a class="chip" href="#calendar">연간 일정 →</a></div></div>`,members,gallery,archive:()=>'<div class="grid">'+fmt(books,(_,i)=>btn(cover(7-i),'book('+(7-i)+')','tile'))+'</div>',store,notice:()=>list(true),board:()=>list(),calendar}
  if(!Object.hasOwn(views,page))page='home'
- $('nav').innerHTML=fmt(Object.keys(nav),k=>`<a class="${page===k?'active':''}" href="#${k}">${nav[k]}</a>`)
+ $('nav').innerHTML=fmt(Object.keys(nav),k=>`<a class="${page===k?'active':''}" ${page===k?'aria-current="page"':''} href="#${k}">${nav[k]}</a>`)
  $('nav').classList.remove('show');$('#menu').setAttribute('aria-expanded','false')
- main.innerHTML=page==='home'?home():`<div class="wrap page"><div class="label">YUNSEUL　 /　 ${page.toUpperCase()}</div><h1>${nav[page]||'2027학년도 일정'}</h1>${views[page]()}</div>`
+ main.innerHTML=page==='home'?home():`<div class="wrap page"><div class="page-heading"><h1>${nav[page]||'2027학년도 일정'}</h1></div>${views[page]()}</div>`
 }
 window.onhashchange=()=>{modal.close();render();scrollTo(0,0)}
 $('nav').onclick=()=>{$('nav').classList.remove('show');$('#menu').setAttribute('aria-expanded','false')}
 render()
+
 
