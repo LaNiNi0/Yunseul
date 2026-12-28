@@ -3,16 +3,19 @@ const female=new URLSearchParams(location.search).get('cast')==='f'
 const names=[...(female?['한지연','권태인','이소해']:['한정우','권태오','이수호']),'류해담','미등록','서지우','남도현','신다온','윤하람']
 const [A,B,C,D]=names
 const keys=['상견례프리패스 유죄인간 인간반장 전생에물개','말수절약형 축구에진심 인간삼각대 우리애착해요','천재개발자 분위기메이커 승부욕없음 아무튼없음','항상절전모드 미모는열일중 데이터수집중 해온에온걸환영해','프로필제출좀 제발 읽씹금지 기다릴게','윤슬의실세 추진력만렙 우리들의대장 충성충성','카메라의아버지 장비에진심 평소엔천사 가끔무서움','자기애만렙 '+(female?'오늘도잘생김':'오늘도예쁨')+' 연애는언제쯤 본인요청','걸어다니는기자단 카메라덕후 사모부성덕 정보력무엇']
+const school=['2학년 5반 · 반장','2학년 3반','2학년 5반 · 부반장','2학년 3반','2학년 3반','3학년','3학년','1학년','1학년']
+const clubRoles=['','부부장','홈페이지 관리자','','','부장','장비 담당','','']
+const memberImages=['jungwoo','taeo','suho','haedam',null,'jiwoo','dohyeon','daon','haram']
 const bio=[
-['10.10',female?171:189,'수영','바다와 탁 트인 풍경','불공평한 일','좋은 풍경 있으면 알려 줘. 같이 보러 가게.'],
-['07.17',female?166:186,'축구','자연스러운 표정','억지로 웃는 사진','인간삼각대 지워라.'],
-['04.05',female?158:187,'코딩','이기는 거','지는 거','홈페이지 오류 제보 환영. 새벽 세 시 이후에는 자고 있을 수도 있음.'],
-['12.31',female?173:192,'낮잠','아이들','시험 문제 풀기','이거 꼭 써야 돼?'],
-['미등록','','미등록','미등록','미등록','작성된 내용이 없습니다.\n\n관리자 메시지   야…… 너만 보내면 된다니까?'],
-[,,,,,'연애는 자유야. 헤어졌다고 동아리 빠지지만 마.'],
-[,,,,,'넘어질 때 카메라부터 지켜 줘.'],
-[,,,,,'제 사진은 제가 보정할게요♡'],
-[,,,,,'저 진짜 윤슬 들어온 거 맞죠?!']]
+['10.10',female?171:189,'수영, 풍경 사진','물, 탁 트인 풍경','불공평한 일','좋은 풍경 발견하면 알려 줘. 같이 찍으러 가자!'],
+['07.17',female?166:186,'축구, 인물 사진','축구, 자연스러운 표정','억지로 웃는 사진','사진 필요하면 말해. 찍어 줄게.'],
+['04.05',female?158:187,'프로그래밍, 게임','이기는 거','지는 거','오류 제보 환영! 키워드에 대한 항의는 반려합니다ㅋㅋ'],
+['12.31',female?173:192,'낮잠','아이들, 조용히 쉬는 시간','시험 문제 풀기','잘 부탁해. …이 정도면 됐지?'],
+[null,null,null,null,null,null],
+[null,null,null,'후배들과 함께하는 동아리 활동',null,'신입들 환영해! 궁금한 거 있으면 언제든 물어봐.'],
+[null,null,null,'카메라 장비','장비 함부로 다루는 것','모르는 건 물어봐. 장비는 빌린 자리에 돌려놓고.'],
+[null,null,'셀카, 인물 사진 보정','칭찬',null,'선배들, 잘 부탁드려요♡ 제 사진은 제가 보정할게요!'],
+[null,null,'사진 촬영','카메라, 윤슬 선배들',null,'선배님들!! 많이 가르쳐 주세요! 열심히 하겠습니다!']]
 const schedule=[
 ['3월','02 개학 · 전학생 전입','05 학급 임원 선출','08–12 부원 모집','15 합격자 발표','17 첫 정기 모임','24 학력평가','27 출사 · 개항장과 자유공원'],
 ['4월','09 에버랜드 봄 소풍','27–30 중간고사'],['5월','14 체육대회 · 축구·농구 결승','22 출사 · 영종도 해변'],['6월','09 학력평가','29–7.2 기말고사'],['7월','16 방학식','17–8.16 여름방학'],['8월','17 개학','25 학력평가 예정','31–9.3 제주도 수학여행'],['9월','11 출사 · 송도 센트럴파크','14–16 추석 연휴','28–10.1 중간고사'],['10월','19 학력평가 예정','29 해온제 부스 설치','30 해온제 · 즉석사진 부스'],['11월','01 재량휴업','18 수능 · 고2 휴업','20 출사 · 월미도와 인천항'],['12월','07–10 기말고사','22–24 사진전 · 사진집 발간','31 방학식'],['2028년 1월','01–30 겨울방학','31 개학'],['2월','04 종업식']]
@@ -60,16 +63,31 @@ $('#edition').title='등장인물 버전 전환'
 $('#edition').onclick=()=>location.search=female?'?cast=m':'?cast=f'
 $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('nav').classList.toggle('show'))
 $('#foot').innerHTML=`<b>윤슬　·　해온고등학교 사진부</b><br>인천광역시 중구　별관 최상층<br>지도교사 오혜진　 부장 서지우　 부부장 ${B}　 장비 담당 남도현<br>홈페이지 관리 ${btn(C,'member(2)','')}<br>홈페이지 이용 중 발생한 오류는 관리자에게 알려주세요. ${ring(4)}<br>© 2027 YUNSEUL. All rights reserved.`
+function recordPast(season,name,years,origin,gender,work) {
+ return `<div class="record-past"><b>${season}　${name}</b><div>${years}</div><div>${origin} · ${gender} · ${work}</div></div>`
+}
 function record(i){
- const info=['초등학교 때부터 함께한 소꿉친구. 둘 다 전생을 기억한다. 이번 생에 처음 만났다.<hr>봄　아랍인 남성<br>여름　조선의 독립을 도운 일본인 여성', '같은 반, 같은 사진부. 당신의 봄생 연인.<hr>봄　줄리언 베일 · 영국인 바이올리니스트<br>그때의 당신을 기억하지 못한다.', '사진부 친구이자 '+A+'의 절친.<hr>이전 기록이 없습니다.', '보름 전 전학 온 같은 반 친구.<hr>PREVIOUS LIFE　[ DATA UNAVAILABLE ]<p id="fail">기록을 불러올 수 없습니다.</p>'+btn('RETRY',"document.getElementById('fail').textContent='정보가 부족합니다.'"), '해온고 2학년 · 윤슬 부원<hr>봄　1930년 해외여행 중 요트가 전복됐다. 선체에 갇힌 당신은 익사했다. 살아남은 연인 줄리언 베일. 이번 생에서 그의 이름은 '+B+'.<hr>여름　처음으로 지난 생을 기억해 냈다. 각성의 계기는 직접 정할 수 있다.<hr>가을　현재 기록 중…<br>이름과 성별, 외모, 성격, 다른 전생의 세부 이야기와 지금의 감정은 당신의 몫이다.']
+ const info=[
+ `당신과는 태어날 때부터 함께한 소꿉친구입니다. 어머니들끼리 절친이며, 열 살 이후 서로가 전생 기억자임을 알고 각자의 전생 이야기를 나누어 온 오랜 버팀목입니다. 전생의 인연은 없으며 이번 생에서 처음 만났습니다.<hr>${recordPast('봄','살림 (Salim)','1798–1830','아랍권','남성','노예 신분')}${recordPast('여름','미즈노 치요 (水野千代)','1901–1978','일본','여성','조선 독립 지원 활동')}`,
+ `당신과는 봄생의 연인이었습니다. 현생에는 고1부터 함께 윤슬에서 활동했고 2학년 때 처음 같은 반이 되었습니다. 당신은 고1 때 ${B}${female?'을':'를'} 알아보았지만, 상대는 전생을 기억하지 못합니다.<hr>${recordPast('봄','줄리언 베일 (Julian Vale)','1902–1938','영국','남성','바이올리니스트')}`,
+ `당신과는 1학년 때 ${A}${female?'을':'를'} 통해 친해진 사진부 친구입니다.<hr>이전 기록이 없습니다.`,
+ `당신과는 3월 2일 전학 온 날 처음 만난 같은 반 친구입니다.<hr>PREVIOUS LIFE　[ DATA UNAVAILABLE ]<p id="fail">기록을 불러올 수 없습니다.</p>${btn('RETRY',"document.getElementById('fail').textContent='정보가 부족합니다.'")}`,
+ `해온고 2학년 3반 · 윤슬 부원<hr>봄　1930년 해외여행 중 요트가 전복되었습니다. 선체에 갇힌 당신은 익사했으며, 연인 줄리언 베일은 살아남았습니다. 이번 생에서 그의 이름은 ${B}입니다.<hr>여름　처음으로 전생의 기억이 각성했습니다.<hr>가을　열 살 이후 전생의 기억을 되찾았습니다.<br>현재 기록 중…`
+ ]
  pop(`<b>◎　SYSTEM ERROR</b><hr>${i===4?'YOUR SOUL RECORD':names[i]}<br>SEASON　${['가을','여름','봄','겨울','가을'][i]}　/　혼륜 ${[3,2,1,4,3][i]}겹<br>MEMORY　${['ACTIVE','INACTIVE','N/A','UNKNOWN','ACTIVE'][i]}<hr>${info[i]}`,true)
 }
-const portrait=i=>`<span class="portrait" style="--bg:linear-gradient(145deg,transparent,#0f345c78),url(${art([3,4,6,8,0,1,5,2,7][i])})">${['JW','TO','SH','HD','?','JW','DH','DO','HR'].map((v,j)=>female&&j<3?['JY','TI','SH'][j]:v)[i]}</span>`
+function portrait(i){
+ if(!female&&memberImages[i])return `<img class="member-photo" src="assets/members/m-${memberImages[i]}.webp" alt="${names[i]} 프로필 사진" loading="lazy" decoding="async">`
+ return `<span class="portrait member-placeholder" style="--bg:linear-gradient(145deg,transparent,#0f345c78),url(${art([3,4,6,8,0,1,5,2,7][i])})">${(female?['JY','TI','SH','HD','?','JW','DH','DO','HR']:['JW','TO','SH','HD','?','JW','DH','DO','HR'])[i]}</span>`
+}
+function memberRole(i){return clubRoles[i]?`<span class="club-role">${clubRoles[i]}</span>`:''}
+function memberTags(i){return `<span class="member-tags">${fmt(keys[i].split(' '),key=>`<span>#${esc(key)}</span>`)}</span>`}
 function member(i){
  const [day,cm,hobby,like,dislike,note]=bio[i]
- pop(`<small>MEMBER　0${i+1}</small><h2>${names[i]}</h2>${portrait(i)}${i===4?'프로필 사진을 등록해 주세요.':''}<p class="tag">#${keys[i].replaceAll(' ','　#')}</p>${day?`생일　${day}　 키　${cm?cm+'cm':'미등록'}<br>취미　${hobby}<br>좋아하는 것　${like}<br>싫어하는 것　${dislike}`:''}<div class="note">${note}</div><div class="spread">${btn('개인 갤러리 ↗','byMember('+i+')')}${i<5?ring(i):''}</div>`)
+ const facts=[['학급',school[i]],['생일',day],['키',cm?cm+'cm':null],['취미',hobby],['좋아하는 것',like],['싫어하는 것',dislike]]
+ pop(`<div class="member-profile"><div class="member-heading"><h2>${names[i]}</h2>${memberRole(i)}</div>${portrait(i)}${i===4?'<p class="profile-reminder">프로필 사진을 등록해 주세요.</p>':''}${memberTags(i)}<dl class="member-info">${fmt(facts.filter(([,value])=>value),([label,value])=>`<dt>${label}</dt><dd>${esc(value)}</dd>`)}</dl>${note?`<div class="note"><small>한 줄 소개</small>${esc(note)}</div>`:'<div class="note"><small>관리자 메시지</small>야…… 너만 보내면 된다니까?</div>'}<div class="spread">${btn('개인 갤러리 ↗','byMember('+i+')')}${i<5?ring(i):''}</div></div>`)
 }
-function members(){return fmt([[0,1,2,3,4],[5,6],[7,8]],(ids,j)=>`<section><h2>${[2,3,1][j]}학년</h2><div class="grid">${fmt(ids,i=>btn(portrait(i)+'<b>'+names[i]+'</b> '+(['반장','부부장', '홈페이지 관리자','NEW','프로필 대기','부장','장비 담당','NEW','NEW'][i])+'<span class="tag">#'+keys[i].split(' ').slice(0,2).join(' #')+'</span>','member('+i+')','tile'))}</div></section>`)}
+function members(){return fmt([[0,1,2,3,4],[5,6],[7,8]],(ids,j)=>`<section><h2>${[2,3,1][j]}학년</h2><div class="grid member-grid">${fmt(ids,i=>btn(portrait(i)+`<span class="member-heading"><b>${names[i]}</b>${memberRole(i)}</span>`+memberTags(i),'member('+i+')','tile member-card'))}</div></section>`)}
 let db={},key='yunseul-'+female
 try{db=JSON.parse(localStorage.getItem(key))||{}}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{alert('브라우저 저장이 제한되어 이번 화면에서만 유지됩니다.')}}

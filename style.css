@@ -162,3 +162,30 @@ input, textarea, form select { padding: 10px; border-radius: 7px; border: 1px so
 /* Preserve the full panoramic clubroom photograph. */
 .page .about-intro { grid-template-columns: minmax(0, 1fr); gap: 24px; }
 .page .about-intro .clubroom-photo { aspect-ratio: auto; height: auto; object-fit: contain; }
+
+/* Member cards and individual profiles */
+.member-grid { align-items: stretch; }
+.member-card { width: 100%; }
+.member-card .member-photo, .member-profile .member-photo, .member-placeholder { width: 100%; aspect-ratio: 3/2; display: block; border-radius: 6px; margin-bottom: 12px; object-fit: cover; object-position: center; }
+.member-profile .member-photo { height: auto; aspect-ratio: auto; object-fit: contain; }
+.member-placeholder { display: flex; }
+.member-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 8px; margin-bottom: 8px; }
+.member-card .member-heading b { margin: 0; font-size: 17px; font-weight: 750; }
+.member-heading h2 { margin: 0; }
+.club-role { color: var(--muted); font-size: 12px; font-weight: 600; }
+.member-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; color: var(--blue-deep); font-size: 14px; line-height: 1.55; font-weight: 650; }
+.member-tags > span { overflow-wrap: anywhere; }
+.member-profile .member-tags { font-size: 16px; margin: 14px 0 20px; }
+.member-info { display: grid; grid-template-columns: minmax(90px, max-content) minmax(0, 1fr); gap: 9px 18px; margin: 0; padding: 17px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.member-info dt { color: var(--muted); font-weight: 600; }
+.member-info dd { margin: 0; }
+.member-profile .note small { display: block; margin-bottom: 6px; font-weight: 650; color: var(--muted); }
+.member-profile .spread { margin-bottom: 0; }
+.profile-reminder { color: var(--muted); }
+.record-past { margin: 12px 0; }
+@media (max-width: 640px) {
+  .member-card .member-heading b { font-size: 16px; }
+  .member-tags { font-size: 13px; gap: 3px 6px; }
+  .member-profile .member-tags { font-size: 15px; }
+  .member-info { gap: 8px 10px; grid-template-columns: minmax(80px, max-content) minmax(0, 1fr); }
+}
