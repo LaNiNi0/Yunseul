@@ -17,8 +17,84 @@ const bio=[
 [null,null,'셀카, 인물 사진 보정','칭찬',null,'선배들, 잘 부탁드려요♡ 제 사진은 제가 보정할게요!'],
 [null,null,'사진 촬영','카메라, 윤슬 선배들',null,'선배님들!! 많이 가르쳐 주세요! 열심히 하겠습니다!']]
 const schedule=[
-['3월','02 개학 · 전학생 전입','05 학급 임원 선출','08–12 부원 모집','15 합격자 발표','17 첫 정기 모임','24 학력평가','27 출사 · 개항장과 자유공원'],
-['4월','09 에버랜드 봄 소풍','27–30 중간고사'],['5월','14 체육대회 · 축구·농구 결승','22 출사 · 영종도 해변'],['6월','09 학력평가','29–7.2 기말고사'],['7월','16 방학식','17–8.16 여름방학'],['8월','17 개학','25 학력평가 예정','31–9.3 제주도 수학여행'],['9월','11 출사 · 송도 센트럴파크','14–16 추석 연휴','28–10.1 중간고사'],['10월','19 학력평가 예정','29 해온제 부스 설치','30 해온제 · 즉석사진 부스'],['11월','01 재량휴업','18 수능 · 고2 휴업','20 출사 · 월미도와 인천항'],['12월','07–10 기말고사','22–24 사진전 · 사진집 발간','31 방학식'],['2028년 1월','01–30 겨울방학','31 개학'],['2월','04 종업식']]
+ [
+  "3월",
+  "02 개학",
+  "05 학급 임원 선출",
+  "08–12 동아리 모집",
+  "15 동아리 합격 발표",
+  "17 윤슬 첫 정기 모임",
+  "24 전국연합학력평가",
+  "27 윤슬 출사 · 개항장·자유공원"
+ ],
+ [
+  "4월",
+  "초 체육대회 선수 선정",
+  "09 에버랜드 봄 소풍",
+  "중순 반티 선정 · 축구·농구 예선",
+  "27–30 중간고사"
+ ],
+ [
+  "5월",
+  "초 구기 종목 예선 재개",
+  "14 체육대회 · 축구·농구 결승 · 즉석사진관",
+  "22 윤슬 출사 · 영종도 해변"
+ ],
+ [
+  "6월",
+  "09 전국연합학력평가",
+  "29–7/2 기말고사"
+ ],
+ [
+  "7월",
+  "16 방학식",
+  "17–8/16 여름방학",
+  "19–21 윤슬 단합 출사 · 속초"
+ ],
+ [
+  "8월",
+  "17 개학",
+  "25 전국연합학력평가",
+  "31–9/3 제주 수학여행"
+ ],
+ [
+  "9월",
+  "11 윤슬 출사 · 송도 센트럴파크",
+  "14–16 추석 연휴",
+  "28–10/1 중간고사"
+ ],
+ [
+  "10월",
+  "05–15 해온제 부스 기획 · 무대 오디션",
+  "18–28 해온제 홍보 · 공연 연습",
+  "19 전국연합학력평가",
+  "25–27 배드민턴 복식 대회",
+  "29 해온제 부스 설치 · 리허설",
+  "30 해온제 · 윤슬 즉석사진관"
+ ],
+ [
+  "11월",
+  "01 재량휴업일",
+  "18 수능 휴업일",
+  "20 윤슬 출사 · 월미도·인천항"
+ ],
+ [
+  "12월",
+  "07–10 기말고사",
+  "22–24 윤슬 사진전",
+  "22 연간사진집 발간",
+  "31 방학식"
+ ],
+ [
+  "2028년 1월",
+  "01–30 겨울방학",
+  "31 개학"
+ ],
+ [
+  "2028년 2월",
+  "04 종업식"
+ ]
+]
 const books=['해온의 사계','청춘, 우리','윤슬이 담은 해온','해온의 자취','한 해의 온도','해온, 그해의 기록','어제의 우리','우리의 계절']
 const shots=[
 [1,'봄이 한 발 먼저','27.03.16',0,'학교생활','별관 쪽은 벌써 분홍빛.'],
@@ -46,7 +122,139 @@ const posts=[
 ['2학년 합격자 그 전학생 맞음?','03.15','이번에 딱 한 자리 났다던데.',[['윤하람','저도 내일모레 처음 봬요!']]],
 ['부원 단독 사진은 구매 못 하나요?','03.15','진지하게 궁금합니다.',[[C,'다섯 명 중 네 명이 반대했습니다.'],['익명','한 명은 누군데요?'],[C,'저요.']]],
 ['카메라 꼭 있어야 하나요?','03.08','입문자도 받아주시나요?',[['남도현','당연하지. 부실에 공용 카메라 있어.']]]]
-const notices=[['새로운 계절을 함께할 여섯 명의 부원을 소개합니다!','03.15','1학년 신다온, 윤하람 외 세 명과 2학년 류해담의 합류를 환영합니다.\n\n3월 17일 수요일 6교시, 별관 최상층 사진부실에서 만나요. 카메라는 없어도 됩니다. 간식은 가져오셔도 됩니다.'],['2027학년도 윤슬 활동 일정','03.05','격주 수요일 6–7교시 정기 모임. 시험과 학교 행사가 우선이며 출사 일정은 날씨에 따라 변경될 수 있습니다.'],['신입생 및 2학년 추가 모집 마감','03.12','3월 8–12일 지원서 및 면접 접수 마감. 1학년 5명, 2학년 결원 1명. 촬영 경험과 장비 소유 여부는 무관합니다.']]
+const notices=[
+ {
+  "date": "2027.03.15",
+  "category": "모집",
+  "title": "2027학년도 윤슬 합격자 발표 및 첫 모임 안내",
+  "body": "안녕하세요, 해온고등학교 사진부 윤슬입니다.\n\n올해 윤슬에 지원해 주신 모든 분께 감사드립니다. 신다온, 윤하람을 포함한 1학년 신입 부원 5명과 2학년 추가 합격자 류해담의 입부를 축하합니다!\n\n첫 정기 모임은 3월 17일(수) 6~7교시, 별관 최상층 윤슬 동아리실에서 진행됩니다. 동아리 활동 안내와 신입 부원 프로필 촬영이 예정되어 있으니 시간에 맞춰 와 주세요. 개인 카메라는 필수 준비물이 아닙니다.\n\n새로운 한 해도 잘 부탁드립니다!",
+  "link": "members"
+ },
+ {
+  "date": "2027.03.12",
+  "category": "모집",
+  "title": "2027학년도 신입 부원 및 2학년 추가 모집 마감 안내",
+  "body": "3월 8일부터 진행한 2027학년도 신입 부원 및 2학년 추가 모집이 마감되었습니다.\n\n바쁜 새 학기 중에도 지원서 작성과 면접에 참여해 주신 모든 분께 감사드립니다. 합격자는 3월 15일(월) 홈페이지 공지와 함께 개별 안내할 예정입니다.\n\n지원 관련 문의는 윤슬 운영진에게 전달해 주세요."
+ },
+ {
+  "date": "2027.03.08",
+  "category": "모집",
+  "title": "2027학년도 사진부 윤슬 부원 모집",
+  "body": "사진으로 해온고의 일상을 함께 기록할 윤슬 신입 부원을 모집합니다!\n\n모집 기간: 3월 8일(월)~12일(금)\n모집 인원: 1학년 5명 및 2학년 1명(결원 충원)\n선발 방법: 지원서 및 면접\n합격 발표: 3월 15일(월)\n\n카메라가 없어도, 촬영 경험이 없어도 괜찮습니다. 사진을 좋아하고 동아리 활동에 성실하게 참여할 학생이라면 누구나 지원할 수 있습니다.\n\n문의는 윤슬 동아리실 또는 운영진에게 해 주세요.",
+  "link": "members"
+ },
+ {
+  "date": "2027.03.05",
+  "category": "일정",
+  "title": "2027학년도 윤슬 연간 활동 일정 안내",
+  "body": "2027학년도 해온고 학사일정에 맞추어 윤슬의 주요 활동 일정을 안내합니다.\n\n정기 모임은 3월 17일부터 격주 수요일 6~7교시에 진행됩니다. 학사일정이나 시험 기간에 따라 모임 및 출사 일정이 변경될 수 있으며, 행사별 촬영과 부스 운영에 관한 자세한 안내는 별도 공지를 확인해 주세요.\n\n올해도 교내 행사 촬영, 정기 출사, 여름 단합 출사 및 연말 사진전과 연간사진집 발간이 예정되어 있습니다.",
+  "link": "calendar"
+ },
+ {
+  "date": "2026.12.31",
+  "category": "사진",
+  "title": "2026 겨울방학식 및 마지막 종례 사진 업로드 안내",
+  "body": "겨울방학식과 마지막 종례 때 촬영한 사진을 갤러리에 올렸습니다. 반별 단체사진과 친구들과 함께한 순간들도 확인하실 수 있습니다.\n\n사진 인화를 원하시는 분은 인화 가능 여부를 확인한 뒤 사진 번호로 신청해 주세요. 올 한 해 윤슬과 함께해 주셔서 감사합니다. 즐거운 겨울방학 보내세요!",
+  "link": "gallery",
+  "event": "학교생활"
+ },
+ {
+  "date": "2026.12.24",
+  "category": "행사",
+  "title": "2026 윤슬 사진전을 마치며 · 올해의 한 컷",
+  "body": "올해 윤슬 사진전을 찾아주시고 ‘올해의 한 컷’ 투표에 참여해 주신 모든 분께 감사드립니다.\n\n재학생 여러분이 보내 주신 투표를 바탕으로 선정된 올해의 한 컷은 전시를 통해 공개했습니다. 앞으로도 여러분과 나눈 순간들을 오래 기억할 수 있도록 사진으로 남기겠습니다.\n\n올해 전시와 사진집 제작을 끝으로 2026학년도 주요 활동을 마무리합니다. 다음 해에도 윤슬에 많은 관심 부탁드립니다."
+ },
+ {
+  "date": "2026.12.22",
+  "category": "사진집",
+  "title": "2026 연간사진집 《어제의 우리》 발간 안내",
+  "body": "윤슬의 2026년 연간사진집 《어제의 우리》가 발간되었습니다.\n\n봄 소풍과 체육대회, 수학여행, 해온제, 정기 출사 등 한 해 동안의 사진과 부원들의 짧은 기록을 한 권에 담았습니다. 사진집은 홈페이지 연간사진집 메뉴에서 확인하고 신청하실 수 있습니다.\n\n사진집 수령에 관한 문의는 윤슬 동아리실로 부탁드립니다.",
+  "link": "archive"
+ },
+ {
+  "date": "2026.12.16",
+  "category": "행사",
+  "title": "2026 윤슬 연말 사진전 관람 안내",
+  "body": "한 해 동안 윤슬 부원들이 담아 온 사진을 모아 연말 사진전을 엽니다.\n\n전시 기간: 12월 22일~24일\n전시 내용: 교내 행사, 일상 스냅, 정기 출사 및 자유 작품\n\n전시 기간에는 올해의 연간사진집 《어제의 우리》도 만나보실 수 있습니다. 수업을 방해하지 않는 시간에 자유롭게 찾아와 주세요. 해온고 학생 여러분의 많은 관람 부탁드립니다."
+ },
+ {
+  "date": "2026.12.11",
+  "category": "공모",
+  "title": "2026 윤슬 ‘올해의 한 컷’ 재학생 투표 안내",
+  "body": "올해 윤슬이 공개한 사진 중 후보작 10장을 선정했습니다. 해온고 재학생 여러분이 가장 기억에 남는 한 컷에 투표해 주세요.\n\n투표 기간: 12월 11일~18일\n참여 대상: 해온고 재학생\n참여 방법: 후보작을 확인한 뒤 가장 마음에 드는 사진 한 장을 선택\n\n선정 결과는 연말 사진전에서 공개됩니다. 여러분의 소중한 한 표를 기다립니다."
+ },
+ {
+  "date": "2026.11.23",
+  "category": "사진",
+  "title": "가을 정기 출사 사진 업로드 안내",
+  "body": "11월 21일 정기 출사에서 촬영한 사진을 갤러리에 올렸습니다. 늦가을의 풍경과 해 질 무렵의 빛을 담아 보았습니다.\n\n촬영자별로 사진을 모아 보거나 인화 가능한 작품을 신청할 수 있습니다. 부원들의 다양한 시선을 함께 감상해 주세요.",
+  "link": "gallery",
+  "event": "정기출사"
+ },
+ {
+  "date": "2026.11.03",
+  "category": "사진",
+  "title": "2026 해온제 사진 업로드 및 인화 신청 안내",
+  "body": "10월 30일 해온제에서 윤슬이 담은 행사 사진을 갤러리에 공개했습니다. 부스, 공연, 축제 풍경, 단체사진 등 다양한 순간을 만나보세요.\n\n즉석사진관을 찾아 주신 분들께도 감사드립니다. 인화는 사진 번호를 확인한 후 신청해 주세요. 게시 동의와 인화 동의는 별도로 확인하며, 인화 가능한 사진만 신청하실 수 있습니다.",
+  "link": "gallery",
+  "event": "축제"
+ },
+ {
+  "date": "2026.10.26",
+  "category": "행사",
+  "title": "해온제 윤슬 즉석사진관 운영 안내",
+  "body": "10월 30일 해온제에서 사진부 윤슬의 즉석사진관을 운영합니다!\n\n친구, 선후배, 가족과 함께 축제의 추억을 남겨 보세요. 부스 운영 중에는 현장 안내에 따라 차례로 촬영을 진행하며, 촬영된 사진은 현장에서 바로 받아보실 수 있습니다.\n\n윤슬은 축제 부스와 공연 현장도 함께 기록할 예정입니다. 방문객 여러분의 많은 관심 부탁드립니다."
+ },
+ {
+  "date": "2026.09.23",
+  "category": "공모",
+  "title": "2026 수학여행 사진 콘테스트 선정작 안내",
+  "body": "수학여행 사진 콘테스트에 참여해 주신 모든 학생 여러분께 감사드립니다.\n\n다양한 여행 풍경과 친구들의 일상이 담긴 사진을 검토해 선정작을 결정했습니다. 선정된 작품의 촬영자에게는 개별 안내하였으며, 공개 동의를 받은 작품은 윤슬의 사진 기록과 연말 전시에 소개됩니다.\n\n소중한 추억을 나누어 주셔서 감사합니다."
+ },
+ {
+  "date": "2026.09.11",
+  "category": "공모",
+  "title": "2026 수학여행 사진 콘테스트 참가 안내",
+  "body": "수학여행에서 여러분이 직접 남긴 특별한 순간을 윤슬과 함께 나누어 주세요!\n\n참가 대상: 수학여행에 참가한 해온고 학생\n접수 기간: 9월 11일~18일\n출품 방법: 직접 촬영한 사진과 제목 또는 짧은 소개를 윤슬 운영진에게 제출\n\n풍경, 친구들과의 추억, 여행지에서 발견한 작은 순간까지 자유롭게 출품할 수 있습니다. 다른 사람이 등장하는 사진은 공개 동의를 받은 뒤 제출해 주세요. 스마트폰으로 촬영한 사진도 환영합니다."
+ },
+ {
+  "date": "2026.09.04",
+  "category": "사진",
+  "title": "2026 수학여행 단체사진 및 현장 사진 업로드 안내",
+  "body": "올해 수학여행에서 남긴 학급 단체사진과 현장 사진을 갤러리에 정리했습니다. 친구들과 함께한 추억을 다시 만나 보세요.\n\n개별 사진의 공개와 인화 가능 여부는 해당 사진에서 확인하실 수 있습니다. 직접 촬영한 사진으로 참여할 수 있는 사진 콘테스트는 별도 공지에서 안내합니다.",
+  "link": "gallery"
+ },
+ {
+  "date": "2026.07.13",
+  "category": "사진",
+  "title": "여름 정기 출사 사진 업로드 안내",
+  "body": "7월 11일 정기 출사에서 촬영한 사진을 갤러리에 올렸습니다. 이번 출사에 참여한 부원들의 작품을 확인해 보세요.\n\n인화 가능 작품은 사진 번호로 신청하실 수 있습니다. 방학 전까지 남은 학기도 즐겁게 마무리하시길 바랍니다.",
+  "link": "gallery",
+  "event": "정기출사"
+ },
+ {
+  "date": "2026.05.18",
+  "category": "사진",
+  "title": "2026 체육대회 경기 및 학급 단체사진 업로드 안내",
+  "body": "5월 15일 체육대회에서 촬영한 경기, 응원전, 계주 및 학급 단체사진을 갤러리에 공개했습니다.\n\n경기에 참여한 학생들뿐 아니라 응원으로 함께해 준 모든 분의 열정을 담았습니다. 인화 가능한 사진을 신청하실 때는 사진 번호를 확인해 주세요. 촬영에 협조해 주신 학생 여러분께 감사드립니다.",
+  "link": "gallery",
+  "event": "체육대회"
+ },
+ {
+  "date": "2026.05.11",
+  "category": "행사",
+  "title": "체육대회 윤슬 즉석사진관 운영 및 행사 촬영 안내",
+  "body": "5월 15일 체육대회 당일 윤슬 즉석사진관을 운영합니다. 반티를 입은 친구들과 함께 기념사진을 남겨 보세요!\n\n윤슬 부원들은 경기, 응원전, 계주 및 학급 단체사진을 나누어 촬영할 예정입니다. 촬영 시 경기 진행에 지장이 없도록 현장 안내에 협조해 주세요.\n\n행사 사진은 정리 후 홈페이지 갤러리에 공개하겠습니다."
+ },
+ {
+  "date": "2026.04.13",
+  "category": "사진",
+  "title": "2026 봄 소풍 사진 및 단체사진 업로드 안내",
+  "body": "4월 10일 봄 소풍에서 기록한 사진을 갤러리에 올렸습니다. 친구들과 함께 찍은 사진과 소풍 풍경을 감상해 주세요.\n\n인화를 원할 경우 사진 번호를 확인하고 인화 신청 메뉴를 이용해 주세요. 앞으로도 학교 행사 사진은 정리 후 순차적으로 공개하겠습니다.",
+  "link": "gallery",
+  "event": "소풍"
+ }
+]
 const nav={home:'홈',about:'윤슬 소개',members:'부원 소개',gallery:'갤러리',archive:'연간사진집',store:'인화 신청',notice:'공지사항',board:'자유게시판'}
 const fmt=(s,f)=>s.map(f).join(''), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const btn=(label,act,cl='chip')=>`<button type="button" class="${cl}" onclick="${act}">${label}</button>`
@@ -99,11 +307,32 @@ function talk(id,items=[]){
 function refresh(id){id[0]==='p'?photo(+id.slice(1)):post(+id.slice(1))}
 function vote(id,v){const d=reactions(id);d.vote=d.vote===v?0:v;save();refresh(id)}
 function comment(e,id){e.preventDefault();const m=e.target.msg.value.trim();if(m){reactions(id).comments.push(m);save();refresh(id);modal.scrollTop=modal.scrollHeight}}
-function post(i,notice=false){
- const [title,date,body,comments]=(notice?notices:posts)[i]
- pop(`<small>2027.${date}　·　${notice?C+' 관리자':'익명'}</small><h2>${title}</h2><div class="note">${body}</div>${!notice&&i===0?'<div class="row">'+btn('1초 전','photo(11)')+btn('뒤돌아본 순간','photo(10)')+'</div>':''}${notice?i===1?calendar():btn('부원 소개 →',"modal.close();location.hash='members'"):talk('b'+i,comments)}`)
+function noticeGo(page,event){
+ if(page==='gallery'){
+  person=-1; eventType=shots.some(s=>s[4]===event)?event:'전체'; sort=0
+ }
+ modal.close();location.hash='#'+page;render()
 }
-function list(notice=false,limit=10){return fmt((notice?notices:posts).slice(0,limit),([t,d],i)=>btn(`<small>${d}</small>${t}<span>↗</span>`,'post('+i+','+notice+')','line'))}
+function showNotice(i){
+ const n=notices[i]
+ if(!n)return
+ const calendarNotice=n.link==='calendar'
+ const extra=calendarNotice?calendar():n.link==='members'?btn('부원 소개 보기 →',`noticeGo('members')`):n.link==='archive'?btn('연간사진집 보기 →',`noticeGo('archive')`):n.link==='gallery'?btn(n.event?`${n.event} 사진 보기 →`:'갤러리 둘러보기 →',`noticeGo('gallery','${n.event||''}')`):''
+ pop(`<article class="notice-content"><p class="notice-meta"><span>${n.category}</span><time datetime="${n.date.replaceAll('.','-')}">${n.date}</time><span>윤슬 운영진</span></p><h2>${esc(n.title)}</h2><div class="notice-body">${fmt(n.body.split('\n\n'),p=>`<p>${esc(p)}</p>`)}</div>${extra?`<div class="notice-extra">${extra}</div>`:''}</article>`)
+ modal.className=calendarNotice?'notice-dialog schedule-dialog':'notice-dialog'
+}
+function post(i,notice=false){
+ if(notice){showNotice(i);return}
+ const [title,date,body,comments]=posts[i]
+ pop(`<small>2027.${date}　·　익명</small><h2>${title}</h2><div class="note">${body}</div>${i===0?'<div class="row">'+btn('1초 전','photo(11)')+btn('뒤돌아본 순간','photo(10)')+'</div>':''}${talk('b'+i,comments)}`)
+}
+let noticeYear='전체'
+function noticeList(){
+ const years=['2027','2026']
+ const filter=fmt(['전체',...years],year=>btn(year==='전체'?'전체':year+'년',`noticeYear='${year}';render()`,noticeYear===year?'chip on':'chip'))
+ return `<div class="notice-toolbar"><div class="row" role="group" aria-label="연도별 공지">${filter}</div></div>${fmt(years.filter(y=>noticeYear==='전체'||noticeYear===y),year=>`<section class="notice-section"><h2>${year}년</h2><div class="notice-table"><div class="notice-table-head"><span>분류</span><span>제목</span><span>등록일</span></div>${fmt(notices.map((n,i)=>({n,i})).filter(({n})=>n.date.startsWith(year)),({n,i})=>btn(`<span class="notice-category">${esc(n.category)}</span><strong>${esc(n.title)}</strong><time datetime="${n.date.replaceAll('.','-')}">${n.date}</time><span class="notice-arrow" aria-hidden="true">›</span>`,`post(${i},true)`,'notice-row'))}</div></section>`)}`
+}
+function list(notice=false,limit=10){return notice?noticeList():fmt(posts.slice(0,limit),([t,d],i)=>btn(`<small>${d}</small>${t}<span>↗</span>`,'post('+i+',false)','line'))}
 const number=i=>'YS-'+shots[i][2].replaceAll('.','')+'-'+String(i+1).padStart(2,'0')
 function photo(i){
  const [img,t,d,k,ev,note]=shots[i]
@@ -143,11 +372,13 @@ function store(){
  <div class="grid">${fmt(ids,i=>`<article>${btn('<img alt="'+shots[i][1]+'" src="'+art(shots[i][0])+'"><small>'+number(i)+' · '+shots[i][4]+'</small><b>'+shots[i][1]+'</b>','photo('+i+')','tile')}<div class="row" style="margin-top:10px">${btn(sold(i)+'장 · 인화 신청','order('+i+')','chip on')}</div></article>`)}</div>
  <p class="hint">전시 전용 사진은 신청할 수 없습니다. 수익은 인화비와 윤슬 운영비로 사용합니다.</p>
  <section><h2>내 신청서</h2><p class="hint">모의 신청과 취소는 이 브라우저의 인화 수량에만 반영됩니다. 실제 결제는 없습니다.</p>${fmt(db.orders||[],(t,i)=>`<div class="spread">${esc(t)}${btn('취소','db.orders.splice('+i+',1);save();render()')}</div>`)}</section>`}
-function calendar(){return `<div class="grid">${fmt(schedule,([m,...events],j)=>`<div class="month"><b>${m}</b>${fmt(events,(v,i)=>`<p class="${!j&&i<4?'past':''}">${v}</p>`)}</div>`)}</div>`}
+function calendar(){
+ return `<article class="schedule-sheet"><header class="schedule-banner"><div class="schedule-banner-copy"><span>해온고등학교 사진부 윤슬</span><h2>2027학년도 연간 일정</h2><p>2027.03. — 2028.02.</p></div><div class="schedule-sea" aria-hidden="true"><i></i></div></header><div class="schedule-months">${fmt(schedule,([month,...events])=>`<section class="schedule-month"><h3>${month}</h3><ul>${fmt(events,v=>{const at=v.indexOf(' '),date=v.slice(0,at),label=v.slice(at+1);return `<li${label.includes('윤슬')||label.includes('사진집 발간')||label.includes('즉석사진관')?' class="club-event"':''}><span>${esc(date)}</span><span>${esc(label)}</span></li>`})}</ul></section>`)}</div><footer class="schedule-footer"><span>윤슬 · 해온고등학교 사진부</span><span>※ 일정은 학교 사정에 따라 변경될 수 있습니다.</span></footer></article>`
+}
 const heading=(name,link)=>`<div class="spread"><h2>${name}</h2><a href="#${link}">전체 보기　↗</a></div>`
 function home(){return `<div class="wrap home">
  <div class="hero"><img src="assets/hero-yunseul.png" alt="윤슬, 해온고등학교 사진부 — YUNSEUL / PHOTO CLUB. 햇빛에 반짝이는 푸른 바다" width="1800" height="420" fetchpriority="high"></div>
- <button class="announce" onclick="post(0,true)"><b>공지</b><strong>${notices[0][0]}</strong><time datetime="2027-03-15">2027.03.15</time><span class="arrow" aria-hidden="true">›</span></button>
+ <button class="announce" onclick="post(0,true)"><b>공지</b><strong>${esc(notices[0].title)}</strong><time datetime="${notices[0].date.replaceAll('.','-')}">${notices[0].date}</time><span class="arrow" aria-hidden="true">›</span></button>
  <section>${heading('최근 사진','gallery')}${tiles(recent.slice(0,4))}</section>
  <section class="split"><div class="panel">${heading('3월 일정','calendar')}${fmt(schedule[0].slice(5),s=>`<div class="line"><small>03.${s.slice(0,2)}</small>${s.slice(3)}</div>`)}</div><div class="panel">${heading('자유게시판','board')}${list(false,3)}</div></section>
  </div>`}
