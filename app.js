@@ -174,19 +174,27 @@ const shots=[
 ["assets/gallery/major-25.webp","은행잎이 물든 교정의 윤슬 부원들","26.11.13",5,"학교생활",""],
 ["assets/gallery/major-26.webp","해 질 무렵 교정을 걷는 윤슬 부원들","27.03.10",6,"학교생활",""]
 ]
+// Cast-specific gallery files; neutral photos are shared between editions.
+const femaleGalleryImages={"9":"assets/gallery/f-scene-9.webp","10":"assets/gallery/f-scene-10.webp","11":"assets/gallery/f-scene-11.webp","64":"assets/gallery/f-scene-64.webp","65":"assets/gallery/f-scene-65.webp","68":"assets/gallery/f-scene-68.webp","69":"assets/gallery/f-scene-69.webp","70":"assets/gallery/f-scene-70.webp","71":"assets/gallery/f-scene-71.webp","72":"assets/gallery/f-scene-72.webp","73":"assets/gallery/f-scene-73.webp","74":"assets/gallery/f-scene-74.webp","75":"assets/gallery/f-scene-75.webp"}
+if(female){
+ for(const [i,path] of Object.entries(femaleGalleryImages))shots[i][0]=path
+ // The eight-member group includes the 2027 incoming members.
+ shots[64][2]='27.03.16'
+ shots[64][4]='학교생활'
+}
 // Explicit sale permissions. Publication consent alone does not authorize prints.
 const sales=[2,null,null,4,null,2,9,1,48,86,97,14,1,0,2,3,1,2,null,null,5,12,null,3,null,17,5,8,14,4,3,11,5,16,2,9,12,11,12,27,24,10,19,12,3,24,11,null,16,10,15,31,13,12,2,1,3,4,5,6,1,0,2,0,53,71,null,null,null,32,null,48,43,null,41,24]
 const photoLikes=[61,24,17,41,103,23,71,28,86,162,143,71,35,27,43,56,39,48,67,54,62,47,21,66,58,58,49,73,84,33,38,36,75,68,29,79,46,106,79,128,72,89,65,92,12,19,22,32,67,16,25,29,30,30,13,33,17,58,28,48,21,8,20,10,112,142,88,102,94,105,104,139,119,127,133,87]
 const photoThreads={"0":[["초록형광펜","별관 가는 길 맞죠?"]],"6":[["농구공어디감","그날 진짜 목소리 다 쉬었음ㅋㅋ"]],"9":[["초코우유파","올해 사진부 진짜 수고 많았어요!"],["부실문닫고가","다들 고마워~"]],"10":[["파란셔츠","왜 이 사진만 계속 보게 됨"],["온이수집가","ㅋㅋㅋㅋ"]],"11":[["심해잠수중","이것도 분위기 좋은데"]],"12":[["물결만보임","물빛 예쁘다..."],["바다수영중","오전 빛 들어올 때 찍었어."]],"15":[["하교후바다","여기 지나갈 때마다 이 색 기다림"],["필름한롤","인화했어요."]],"17":[["비오는날좋음","물웅덩이 반영 미쳤다"]],"19":[["파란셔츠","이거 분위기 너무 좋다"],["무슨렌즈쓰세요","인화는 안 되는구나ㅠㅠ"]],"20":[["소금빵좋아","이 장면 영화 같다"],["아이스티얼음만","친구랑 인화했음"]],"22":[["달고나필름","이 꽃집? 저번에 저도 지나갔어요"]],"26":[["매점줄세번째","아 마지막 하나가 원래 제일 맛있지ㅋㅋ"]],"27":[["고양이놓치지마","얘가 카메라 보는 표정ㅋㅋㅋ"],["버그퇴치중","오늘의 모델님입니다."],["필름한롤","귀여워서 인화할 거"]],"29":[["초점이탈","손부터 나오는 게 너무 웃김"]],"33":[["급식충전중","저 순간 진짜 거의 넘어질 뻔했는데 잘 나왔다"]],"37":[["창가자리원함","해온제 끝나고 집 갈 때 딱 이 느낌이었음"],["달빛필름","내년에도 열어주세요"]],"39":[["냠냠급식","표정들 뭐냐고ㅋㅋ"],["온기수집","친구랑 실물 인화 받았는데 진짜 예쁨"],["버그퇴치중","소품 정리는 꼭 부탁드립니다ㅋㅋ"]],"41":[["별관계단두칸","무대 다시 보고 싶다"]],"48":[["버스맨뒷자리","사진만 봐도 또 가고 싶음ㅠ"]],"57":[["필름한롤","겨울 햇빛까지 사진 같다"]],"58":[["고양이놓치지마","우리 학교 고양이 맞죠??"]],"60":[["무슨렌즈쓰세요","조명 색 너무 좋음"]],"64":[["필름한롤","이날 출사 날씨 진짜 좋았지"],["파란셔츠","다 같이 찍힌 사진 귀하다"]],"65":[["소금빵좋아","사진전 다시 가고 싶다ㅠ"],["부실문닫고가","올해도 다들 수고했어!"]],"66":[["파란셔츠","광고 사진 아니냐고ㅋㅋ"],["바다수영중","아니 찍는 줄도 몰랐는데"]],"67":[["급식충전중","사진 찍는 애도 누군가 찍고 있었네ㅋㅋ"]],"68":[["하교후바다","풍경 보고 있다가 인물도 보게 됨"]],"69":[["냠냠급식","사진 보여주는 거 진짜 신나 보이네ㅋㅋ"],["버그퇴치중","사진은 감상이 중요하죠"]],"70":[["농구공어디감","이날 사진 열심히 찍던 거 기억남"]],"71":[["창가자리원함","이렇게 웃는 거 처음 봄"],["파란셔츠","이 사진 인화 신청했다ㅋㅋ"],["구장끝나고","경기 끝났으니까."]],"72":[["별관계단두칸","이때 열심히 준비하더라"],["부실문닫고가","선물 꾸러미 정리해 준 사람들 고마워~"]],"73":[["무슨렌즈쓰세요","인화 버튼 없는 거 너무 아쉽다ㅠ"],["버그퇴치중","동의 없는 인화는 안 됩니다!"]],"74":[["온기수집","은행잎 색감도 좋고 다들 잘 나온 듯"],["냠냠급식","사모부는 사진 찍는 표정도 달라ㅋㅋ"]],"75":[["새교과서냄새","아 이분들이 사모부구나"],["필름한롤","맞음ㅋㅋ 올해도 잘 부탁드립니다"]]}
 const photoDislikes=i=>[1,4,9,10,11].includes(i)?(i===9?3:1):0
-const hiddenPhotos=new Set([1,2,4])
+const hiddenPhotos=new Set([1,2,4,...(female?[66,67]:[])])
 const visiblePhoto=i=>!!shots[i]&&!hiddenPhotos.has(i)
 const printable=i=>visiblePhoto(i)&&Number.isInteger(sales[i])
 const formerPhotoNumbers={10:'YS-261030-11',11:'YS-261030-12'}
 const orderMatches=(i,t)=>typeof t==='string'&&(t.startsWith(number(i)+' ')||(formerPhotoNumbers[i]&&t.startsWith(formerPhotoNumbers[i]+' ')))
 const sold=i=>sales[i]+(db.orders||[]).reduce((total,t)=>total+(orderMatches(i,t)?Number(t.split(' × ').pop())||0:0),0)
 const recent=shots.map((_,i)=>i).filter(visiblePhoto).sort((a,b)=>shots[b][2].localeCompare(shots[a][2]))
-const castText=s=>s.replace(/\{\{([ABCD])\}\}/g,(_,k)=>({A,B,C,D})[k])
+const castText=s=>s.replace(/\{\{([ABCD])\}\}/g,(_,k)=>({A,B,C,D})[k]).replace(/수호 선배/g,female?'소해 선배':'수호 선배')
 const posts=[
  {
   "date": "2027.03.17",
@@ -239,10 +247,6 @@ const posts=[
     "date": "2027.03.17",
     "time": "09:06"
    }
-  ],
-  "photos": [
-   11,
-   10
   ]
  },
  {
@@ -523,9 +527,6 @@ const posts=[
     "date": "2027.03.16",
     "time": "18:07"
    }
-  ],
-  "photos": [
-   0
   ]
  },
  {
@@ -743,9 +744,6 @@ const posts=[
     "date": "2026.12.31",
     "time": "16:28"
    }
-  ],
-  "photos": [
-   8
   ]
  },
  {
@@ -874,9 +872,6 @@ const posts=[
     "date": "2026.11.23",
     "time": "20:55"
    }
-  ],
-  "photos": [
-   3
   ]
  },
  {
@@ -969,9 +964,6 @@ const posts=[
     "date": "2026.11.03",
     "time": "18:29"
    }
-  ],
-  "photos": [
-   9
   ]
  },
  {
@@ -1285,9 +1277,6 @@ const posts=[
     "date": "2026.07.13",
     "time": "21:08"
    }
-  ],
-  "photos": [
-   5
   ]
  },
  {
@@ -1391,9 +1380,6 @@ const posts=[
     "date": "2026.05.19",
     "time": "08:32"
    }
-  ],
-  "photos": [
-   6
   ]
  },
  {
@@ -1476,9 +1462,6 @@ const posts=[
     "date": "2026.04.13",
     "time": "18:10"
    }
-  ],
-  "photos": [
-   7
   ]
  },
  {
@@ -2367,7 +2350,7 @@ function record(i){
  pop(`<b>◎　SYSTEM ERROR</b><hr>${i===4?'YOUR SOUL RECORD':names[i]}<br>SEASON　${['가을','여름','봄','겨울','가을'][i]}　/　혼륜 ${[3,2,1,4,3][i]}겹<br>MEMORY　${['ACTIVE','INACTIVE','N/A','UNKNOWN','ACTIVE'][i]}<hr>${info[i]}`,true)
 }
 function portrait(i){
- if(!female&&memberImages[i])return `<img class="member-photo" src="assets/members/m-${memberImages[i]}.webp" alt="${names[i]} 프로필 사진" loading="lazy" decoding="async">`
+ if(memberImages[i])return `<img class="member-photo" src="assets/members/${female?"f":"m"}-${memberImages[i]}.webp" alt="${names[i]} 프로필 사진" loading="lazy" decoding="async">`
  return `<span class="portrait member-placeholder" style="--bg:linear-gradient(145deg,transparent,#0f345c78),url(${art([3,4,6,8,0,1,5,2,7][i])})">${(female?['JY','TI','SH','HD','?','JW','DH','DO','HR']:['JW','TO','SH','HD','?','JW','DH','DO','HR'])[i]}</span>`
 }
 function memberRole(i){return clubRoles[i]?`<span class="club-role">${clubRoles[i]}</span>`:''}
@@ -2472,8 +2455,7 @@ function post(i,notice=false){
  if(notice){showNotice(i);return}
  const p=posts[i]
  if(!p)return
- const media=p.photos?.length?`<div class="row board-related">${fmt(p.photos,j=>shots[j]?btn(`${number(j)} ↗`,`photo(${j})`):'')}</div>`:''
- pop(`<article class="board-detail"><h2>${esc(p.title)}</h2><div class="board-post-meta"><b>${esc(p.nick)}</b>${p.nick==='버그퇴치중'?'<span class="board-admin">관리자</span>':''}<time datetime="${p.date.replaceAll('.','-')}T${p.time}">${p.date} ${p.time}</time></div><div class="board-post-body">${esc(p.body)}</div>${media}${boardComments(i)}</article>`)
+ pop(`<article class="board-detail"><h2>${esc(p.title)}</h2><div class="board-post-meta"><b>${esc(p.nick)}</b>${p.nick==='버그퇴치중'?'<span class="board-admin">관리자</span>':''}<time datetime="${p.date.replaceAll('.','-')}T${p.time}">${p.date} ${p.time}</time></div><div class="board-post-body">${esc(p.body)}</div>${boardComments(i)}</article>`)
  modal.className='board-dialog'
 }
 let noticeYear='전체'
@@ -2498,7 +2480,7 @@ function photoCard(i,sale=false){
 function photo(i){
  if(!visiblePhoto(i))return
  const [img,t,d,k,ev,note]=shots[i]
- pop(`<article class="photo-detail"><header class="photo-detail-head"><h2>${number(i)}</h2><div class="photo-detail-meta"><span>${esc(ev)}</span><time datetime="${photoDate(i).replaceAll('.','-')}">${photoDate(i)}</time>${btn(esc(names[k]),'member('+k+')','photo-author-link')}</div></header><img class="wide gallery-full" alt="${boardAttr(t)}" src="${shotImage(i)}"><div class="spread photo-detail-bottom">${printable(i)?`<small>누적 인화 ${sold(i)}장</small>`:'<small>전시 전용</small>'}${printable(i)?btn('인화 신청','order('+i+')'):''}</div>${note?`<p class="photo-caption">${esc(note)}</p>`:''}${i===10||i===11?'<div class="row">'+btn('다른 순간 보기','photo('+(21-i)+')')+btn('관련 게시글','post(0)')+'</div>':''}${talk('p'+i,photoThreads[i]||[])}</article>`)
+ pop(`<article class="photo-detail"><header class="photo-detail-head"><h2>${number(i)}</h2><div class="photo-detail-meta"><span>${esc(ev)}</span><time datetime="${photoDate(i).replaceAll('.','-')}">${photoDate(i)}</time>${btn(esc(names[k]),'member('+k+')','photo-author-link')}</div></header><img class="wide gallery-full" alt="${boardAttr(t)}" src="${shotImage(i)}"><div class="spread photo-detail-bottom">${printable(i)?`<small>누적 인화 ${sold(i)}장</small>`:'<small>전시 전용</small>'}${printable(i)?btn('인화 신청','order('+i+')'):''}</div>${note?`<p class="photo-caption">${esc(note)}</p>`:''}${i===10||i===11?'<div class="row">'+btn('다른 순간 보기','photo('+(21-i)+')')+'</div>':''}${talk('p'+i,photoThreads[i]||[])}</article>`)
 }
 function tiles(ids){return `<div class="grid gallery-grid">${fmt(ids,i=>photoCard(i))}</div>`}
 let person=-1,eventType='전체',sort=0,galleryYear='전체'
