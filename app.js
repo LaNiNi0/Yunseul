@@ -114,14 +114,1552 @@ const sales=[6,9,7,12,null,5,18,8,58,186,97,14]
 const printable=i=>Number.isInteger(sales[i])
 const sold=i=>sales[i]+(db.orders||[]).reduce((total,t)=>total+(typeof t==='string'&&t.startsWith(number(i)+' ')?Number(t.split(' × ').pop())||0:0),0)
 const recent=shots.map((_,i)=>i).sort((a,b)=>shots[b][2].localeCompare(shots[a][2]))
+const castText=s=>s.replace(/\{\{([ABCD])\}\}/g,(_,k)=>({A,B,C,D})[k])
 const posts=[
-['1초 차이인데 왜 97장이나 팔린 거예요?','03.17','어제 저녁엔 81장이었는데 오늘 아침엔 97장… 바로 전 사진은 아직 14장이던데. 누가 밤새 16장 산 거예요? ㅋㅋ', [['윤하람','두 장 번갈아 보세요. 오른쪽 끝에 '+B+' 선배만 뒤돌아봐요.'],['익명','잠깐. 요즘 그 선배 좋아한다는 애 혹시…'],[C,'16명이 한 장씩 샀을 수도 있잖아 ㅋㅋ 숫자만 보고 실명 추측은 금지!']]],
-
-['키워드는 본인이 직접 단 거예요??','03.16','분위기메이커까진 알겠는데 #승부욕없음 #아무튼없음 이건 대체 ㅋㅋㅋ',[[C,'네! 제가 직접 달았습니다.'],['익명','아뇨 각자 자기 거요 ㅋㅋㅋ'],[C,'제 건 제가 달았고요.'],[C,'나머지도 제가 달았습니다.'],[B,'그럼 지우는 것도 네가 해라.'],[C,'현재 관리자가 부재중입니다.']]],
-['사진부 화보집 만들어 주세요','03.16','가격은 얼마든지 괜찮습니다.',[[C,'사진집은 12월에 나옵니다!'],['익명','사진부가 찍은 사진 말고 사진부를 찍은 사진이요.'],[C,'아.']]],
-['2학년 합격자 그 전학생 맞음?','03.15','이번에 딱 한 자리 났다던데.',[['윤하람','저도 내일모레 처음 봬요!']]],
-['부원 단독 사진은 구매 못 하나요?','03.15','진지하게 궁금합니다.',[[C,'다섯 명 중 네 명이 반대했습니다.'],['익명','한 명은 누군데요?'],[C,'저요.']]],
-['카메라 꼭 있어야 하나요?','03.08','입문자도 받아주시나요?',[['남도현','당연하지. 부실에 공용 카메라 있어.']]]]
+ {
+  "date": "2027.03.17",
+  "time": "08:42",
+  "nick": "삼각대왜이렇게비쌈",
+  "title": "1초 차이인데 왜 97장이나 팔린 거예요?",
+  "body": "어제 저녁엔 81장이었는데 오늘 아침엔 97장… 바로 전 사진은 아직 14장인데요. 누가 밤새 16장 산 거예요? ㅋㅋ",
+  "likes": 118,
+  "dislikes": 3,
+  "comments": [
+   {
+    "nick": "온이수집가",
+    "text": "두 장 번갈아 보세요. 오른쪽 끝에 {{B}} 선배만 뒤돌아봐요.",
+    "likes": 37,
+    "date": "2027.03.17",
+    "time": "08:46"
+   },
+   {
+    "nick": "냠냠급식",
+    "text": "아 그래서 저 차이였음? 난 진짜 같은 사진인 줄",
+    "likes": 14,
+    "date": "2027.03.17",
+    "time": "08:50"
+   },
+   {
+    "nick": "파란셔츠",
+    "text": "잠깐 요즘 그 선배 좋아한다는 애 혹시…",
+    "likes": 3,
+    "date": "2027.03.17",
+    "time": "08:54"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "16명이 한 장씩 샀을 수도 있잖아 ㅋㅋ 숫자만 보고 실명 추측 금지!",
+    "likes": 51,
+    "date": "2027.03.17",
+    "time": "08:58"
+   },
+   {
+    "nick": "심해잠수중",
+    "text": "진짜 산 사람이 몇 명인지는 아무도 모름",
+    "likes": 19,
+    "date": "2027.03.17",
+    "time": "09:02"
+   },
+   {
+    "nick": "삼각대왜이렇게비쌈",
+    "text": "ㅋㅋㅋㅋ 알겠슴다 그냥 너무 신기해서요",
+    "likes": 8,
+    "date": "2027.03.17",
+    "time": "09:06"
+   }
+  ],
+  "photos": [
+   11,
+   10
+  ]
+ },
+ {
+  "date": "2027.03.16",
+  "time": "21:19",
+  "nick": "오늘도보정중",
+  "title": "키워드는 본인이 직접 단 거예요??",
+  "body": "분위기메이커까진 알겠는데 #승부욕없음 #아무튼없음 이건 대체 ㅋㅋㅋ 다들 본인이 적은 건가요?",
+  "likes": 93,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "버그퇴치중",
+    "text": "네! 제가 직접 달았습니다.",
+    "likes": 24,
+    "date": "2027.03.16",
+    "time": "21:24"
+   },
+   {
+    "nick": "오늘도보정중",
+    "text": "아뇨 각자 자기 거요 ㅋㅋㅋ",
+    "likes": 12,
+    "date": "2027.03.16",
+    "time": "21:29"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "제 건 제가 달았고요.",
+    "likes": 16,
+    "date": "2027.03.16",
+    "time": "21:34"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "나머지도 제가 달았습니다.",
+    "likes": 53,
+    "date": "2027.03.16",
+    "time": "21:39"
+   },
+   {
+    "nick": "구장끝나고",
+    "text": "그럼 지우는 것도 네가 해라.",
+    "likes": 44,
+    "date": "2027.03.16",
+    "time": "21:44"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "현재 관리자가 부재중입니다.",
+    "likes": 72,
+    "date": "2027.03.16",
+    "time": "21:49"
+   },
+   {
+    "nick": "점심시간이좋아",
+    "text": "아 여기서부터 개웃기다",
+    "likes": 14,
+    "date": "2027.03.16",
+    "time": "21:54"
+   }
+  ]
+ },
+ {
+  "date": "2027.03.16",
+  "time": "16:37",
+  "nick": "돈모아서필카",
+  "title": "사진부 화보집 만들어 주세요",
+  "body": "가격은 얼마든지 괜찮습니다.",
+  "likes": 125,
+  "dislikes": 7,
+  "comments": [
+   {
+    "nick": "버그퇴치중",
+    "text": "사진집은 12월에 나옵니다!",
+    "likes": 25,
+    "date": "2027.03.16",
+    "time": "16:43"
+   },
+   {
+    "nick": "돈모아서필카",
+    "text": "사진부가 찍은 사진 말고 사진부를 찍은 사진이요.",
+    "likes": 72,
+    "date": "2027.03.16",
+    "time": "16:49"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "아.",
+    "likes": 64,
+    "date": "2027.03.16",
+    "time": "16:55"
+   },
+   {
+    "nick": "초점이탈",
+    "text": "수호 선배 댓글 하나로 모든 게 느껴짐",
+    "likes": 24,
+    "date": "2027.03.16",
+    "time": "17:01"
+   },
+   {
+    "nick": "물결만보임",
+    "text": "동의 없이 촬영은 하지 말자 얘들아",
+    "likes": 31,
+    "date": "2027.03.16",
+    "time": "17:07"
+   }
+  ]
+ },
+ {
+  "date": "2027.03.15",
+  "time": "18:06",
+  "nick": "교과서어딨지",
+  "title": "2학년 합격자 그 전학생 맞음?",
+  "body": "이번에 딱 한 자리 났다던데 공지에 그 이름 있는 거 맞죠?",
+  "likes": 56,
+  "dislikes": 4,
+  "comments": [
+   {
+    "nick": "온이수집가",
+    "text": "저도 내일모레 처음 봬요!",
+    "likes": 10,
+    "date": "2027.03.15",
+    "time": "18:10"
+   },
+   {
+    "nick": "민트샤프",
+    "text": "공지에 이름은 있더라. 선배들 첫 모임 17일이래",
+    "likes": 8,
+    "date": "2027.03.15",
+    "time": "18:14"
+   },
+   {
+    "nick": "눈뜨면지각",
+    "text": "전학 온 지 얼마 안 됐는데 벌써 동아리 들어갔구나",
+    "likes": 5,
+    "date": "2027.03.15",
+    "time": "18:18"
+   }
+  ]
+ },
+ {
+  "date": "2027.03.15",
+  "time": "12:16",
+  "nick": "무슨렌즈쓰세요",
+  "title": "부원 단독 사진은 구매 못 하나요?",
+  "body": "진지하게 궁금합니다. 갤러리 사진인데 인화 신청 버튼이 없어서요.",
+  "likes": 76,
+  "dislikes": 3,
+  "comments": [
+   {
+    "nick": "버그퇴치중",
+    "text": "다섯 명 중 네 명이 반대했습니다.",
+    "likes": 36,
+    "date": "2027.03.15",
+    "time": "12:21"
+   },
+   {
+    "nick": "바다보고싶다",
+    "text": "한 명은 누군데요?",
+    "likes": 21,
+    "date": "2027.03.15",
+    "time": "12:26"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "저요.",
+    "likes": 52,
+    "date": "2027.03.15",
+    "time": "12:31"
+   },
+   {
+    "nick": "장비는제자리",
+    "text": "게시 허락이랑 인화 허락은 다른 거야.",
+    "likes": 20,
+    "date": "2027.03.15",
+    "time": "12:36"
+   },
+   {
+    "nick": "무슨렌즈쓰세요",
+    "text": "앗 넵 이해했습니다 ㅠㅠ",
+    "likes": 4,
+    "date": "2027.03.15",
+    "time": "12:41"
+   }
+  ]
+ },
+ {
+  "date": "2027.03.08",
+  "time": "17:43",
+  "nick": "셔터누르는법",
+  "title": "카메라 꼭 있어야 하나요?",
+  "body": "입문자도 받아주시나요? 진짜 폰으로밖에 안 찍어 봤어요",
+  "likes": 17,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "장비는제자리",
+    "text": "당연하지. 부실에 공용 카메라 있어.",
+    "likes": 11,
+    "date": "2027.03.08",
+    "time": "17:49"
+   },
+   {
+    "nick": "셔터누르는법",
+    "text": "오 감사합니다! 지원할게요",
+    "likes": 2,
+    "date": "2027.03.08",
+    "time": "17:55"
+   },
+   {
+    "nick": "필름한롤",
+    "text": "나도 처음엔 폰으로만 찍었음 괜찮아",
+    "likes": 5,
+    "date": "2027.03.08",
+    "time": "18:01"
+   }
+  ]
+ },
+ {
+  "date": "2027.03.17",
+  "time": "07:51",
+  "nick": "빵사러감",
+  "title": "오늘 첫 정기 모임이죠",
+  "body": "동아리실 별관 꼭대기 맞죠? 종 치면 바로 가면 되는 거겠죠ㅠㅠ",
+  "likes": 24,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "달고나필름",
+    "text": "ㅇㅇ 최상층 맞음",
+    "likes": 3,
+    "date": "2027.03.17",
+    "time": "07:55"
+   },
+   {
+    "nick": "부실문닫고가",
+    "text": "6교시 시작 전에 와 주면 돼! 길 헷갈리면 별관 앞에서 물어봐.",
+    "likes": 8,
+    "date": "2027.03.17",
+    "time": "07:59"
+   },
+   {
+    "nick": "빵사러감",
+    "text": "감사합니다!!",
+    "likes": 1,
+    "date": "2027.03.17",
+    "time": "08:03"
+   }
+  ]
+ },
+ {
+  "date": "2027.03.16",
+  "time": "17:52",
+  "nick": "해바라기0",
+  "title": "별관 옆에 벚꽃 피기 시작했네",
+  "body": "아까 지나가다 봤는데 벌써 저렇게 예뻤나. 사진 찍으러 가고 싶다",
+  "likes": 38,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "바다수영중",
+    "text": "햇빛 좋을 때 찍으면 더 예쁘더라.",
+    "likes": 7,
+    "date": "2027.03.16",
+    "time": "17:57"
+   },
+   {
+    "nick": "연필깎이",
+    "text": "이번 주 비 안 왔으면",
+    "likes": 3,
+    "date": "2027.03.16",
+    "time": "18:02"
+   },
+   {
+    "nick": "카메라배터리0",
+    "text": "점심시간에 가면 사람 너무 많음ㅋㅋ",
+    "likes": 2,
+    "date": "2027.03.16",
+    "time": "18:07"
+   }
+  ],
+  "photos": [
+   0
+  ]
+ },
+ {
+  "date": "2027.03.13",
+  "time": "20:22",
+  "nick": "아직도겨울",
+  "title": "작년 사진집 아직 신청되나요",
+  "body": "어제의 우리 책 실물 보고 너무 예뻐서... 지금 신청해도 되는지 궁금해요!",
+  "likes": 12,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "부실문닫고가",
+    "text": "연간사진집에서 신청하고 수령 일정은 부실에 문의해 줘.",
+    "likes": 5,
+    "date": "2027.03.13",
+    "time": "20:28"
+   },
+   {
+    "nick": "아직도겨울",
+    "text": "넵!!",
+    "likes": 1,
+    "date": "2027.03.13",
+    "time": "20:34"
+   }
+  ]
+ },
+ {
+  "date": "2027.03.12",
+  "time": "18:33",
+  "nick": "새학기살려",
+  "title": "동아리 면접 끝난 사람",
+  "body": "나 너무 떨려서 카메라 왜 좋아하냐는 질문에 예뻐서요만 세 번 말함 ㅋㅋㅋㅋㅠㅠ",
+  "likes": 29,
+  "dislikes": 2,
+  "comments": [
+   {
+    "nick": "커튼사이",
+    "text": "ㅋㅋㅋㅋ 나도 질문 하나 못 알아들어서 다시 물어봤어",
+    "likes": 7,
+    "date": "2027.03.12",
+    "time": "18:37"
+   },
+   {
+    "nick": "필름한롤",
+    "text": "괜찮아 그럴 수 있지",
+    "likes": 3,
+    "date": "2027.03.12",
+    "time": "18:41"
+   },
+   {
+    "nick": "새학기살려",
+    "text": "월요일까지 어떻게 기다림",
+    "likes": 4,
+    "date": "2027.03.12",
+    "time": "18:45"
+   },
+   {
+    "nick": "온이수집가",
+    "text": "저는 이미 홈페이지 새로고침 중입니다",
+    "likes": 8,
+    "date": "2027.03.12",
+    "time": "18:49"
+   }
+  ]
+ },
+ {
+  "date": "2027.03.10",
+  "time": "19:06",
+  "nick": "바닷가의자",
+  "title": "이번에 첫 출사 개항장 맞죠?",
+  "body": "일정에 개항장이라고 적혀 있던데 자유공원도 가는 건가 궁금해요.",
+  "likes": 9,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "바다수영중",
+    "text": "응, 공지 일정 보면 그렇게 돼 있어. 자세한 건 첫 모임 때 안내할 거야.",
+    "likes": 4,
+    "date": "2027.03.10",
+    "time": "19:11"
+   },
+   {
+    "nick": "바닷가의자",
+    "text": "오오 감사합니다",
+    "likes": 1,
+    "date": "2027.03.10",
+    "time": "19:16"
+   }
+  ]
+ },
+ {
+  "date": "2027.03.08",
+  "time": "12:44",
+  "nick": "점심종다음",
+  "title": "진짜 사진부 활동 재밌어 보임",
+  "body": "작년에 친구들이 찍어 온 축제 사진 보고 올해는 지원해 보려고. 다들 같이 가자",
+  "likes": 21,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "소금빵좋아",
+    "text": "나도 작년 부스 갔다가 한참 구경함",
+    "likes": 2,
+    "date": "2027.03.08",
+    "time": "12:50"
+   },
+   {
+    "nick": "망원경아님",
+    "text": "면접 보는 거 떨린다",
+    "likes": 2,
+    "date": "2027.03.08",
+    "time": "12:56"
+   },
+   {
+    "nick": "부실문닫고가",
+    "text": "지원서 잘 써서 와! 카메라 없어도 괜찮아.",
+    "likes": 6,
+    "date": "2027.03.08",
+    "time": "13:02"
+   }
+  ]
+ },
+ {
+  "date": "2027.03.06",
+  "time": "14:20",
+  "nick": "고래는못찍어",
+  "title": "수평선 수평 맞추는 거 은근 어렵네요",
+  "body": "폰으로 바다 찍으면 맨날 한쪽으로 기울어짐 ㅠㅠ 격자 켜면 나은가요?",
+  "likes": 7,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "광각좋음",
+    "text": "격자랑 수평계 켜고 찍어 봐. 나중에 크롭해도 됨",
+    "likes": 3,
+    "date": "2027.03.06",
+    "time": "14:24"
+   },
+   {
+    "nick": "고래는못찍어",
+    "text": "알겠슴다",
+    "likes": 0,
+    "date": "2027.03.06",
+    "time": "14:28"
+   }
+  ]
+ },
+ {
+  "date": "2027.02.04",
+  "time": "17:38",
+  "nick": "겨울귤한박스",
+  "title": "오늘 종업식 사진 예쁘게 나왔으면",
+  "body": "친구들이랑 마지막으로 찍었는데 뒤에 바다까지 보여서 좋더라. 한 해 잘 보냈다ㅠ",
+  "likes": 28,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "연필깎이",
+    "text": "내년엔 같은 반이었으면 제발",
+    "likes": 9,
+    "date": "2027.02.04",
+    "time": "17:43"
+   },
+   {
+    "nick": "부실문닫고가",
+    "text": "다들 수고했어. 따뜻하게 보내고 새 학기에 보자!",
+    "likes": 6,
+    "date": "2027.02.04",
+    "time": "17:48"
+   },
+   {
+    "nick": "쪽지접기",
+    "text": "반 바뀌어도 사진은 남아 있어서 좋다",
+    "likes": 8,
+    "date": "2027.02.04",
+    "time": "17:53"
+   }
+  ]
+ },
+ {
+  "date": "2026.12.31",
+  "time": "16:04",
+  "nick": "한교시만더",
+  "title": "마지막 종례 단체사진 떴다",
+  "body": "우리 반 옆 반까지 같이 찍은 거 진짜 좋아 ㅋㅋㅋㅋ 방금 단톡방에도 올라옴. 인화해야지",
+  "likes": 54,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "연필깎이",
+    "text": "뒷줄 나임 ㅋㅋㅋ 표정 무슨 일이야",
+    "likes": 9,
+    "date": "2026.12.31",
+    "time": "16:10"
+   },
+   {
+    "nick": "한교시만더",
+    "text": "야 너 눈 감았어",
+    "likes": 4,
+    "date": "2026.12.31",
+    "time": "16:16"
+   },
+   {
+    "nick": "필름한롤",
+    "text": "저건 인화할 수 있대",
+    "likes": 11,
+    "date": "2026.12.31",
+    "time": "16:22"
+   },
+   {
+    "nick": "장비는제자리",
+    "text": "사진 번호 확인하고 신청하면 돼.",
+    "likes": 5,
+    "date": "2026.12.31",
+    "time": "16:28"
+   }
+  ],
+  "photos": [
+   8
+  ]
+ },
+ {
+  "date": "2026.12.24",
+  "time": "19:32",
+  "nick": "별관계단두칸",
+  "title": "사진전 구경하고 왔는데 괜히 울컥함",
+  "body": "3월 교정부터 체육대회 축제 추억 쭉 걸려 있는데 벌써 1년이 끝났다는 게 실감 나더라. 사진부 고생 많았어요",
+  "likes": 61,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "소금빵좋아",
+    "text": "나도 올해의 한 컷 후보 보고 한참 고민함",
+    "likes": 10,
+    "date": "2026.12.24",
+    "time": "19:36"
+   },
+   {
+    "nick": "바다수영중",
+    "text": "좋게 봐 줘서 고마워.",
+    "likes": 8,
+    "date": "2026.12.24",
+    "time": "19:40"
+   },
+   {
+    "nick": "점심시간이좋아",
+    "text": "친구들이랑 같이 보니까 더 좋았음",
+    "likes": 4,
+    "date": "2026.12.24",
+    "time": "19:44"
+   },
+   {
+    "nick": "커튼사이",
+    "text": "사진집도 실물이 예쁘더라",
+    "likes": 3,
+    "date": "2026.12.24",
+    "time": "19:48"
+   }
+  ]
+ },
+ {
+  "date": "2026.12.22",
+  "time": "17:21",
+  "nick": "내년엔지각금지",
+  "title": "2026 사진집 표지 너무 잘 뽑은 듯",
+  "body": "어제의 우리... 제목도 좋고 푸른 밤 풍경이 딱 해온 느낌임",
+  "likes": 33,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "필름한롤",
+    "text": "맞아 책장에 꽂아 두고 싶어",
+    "likes": 6,
+    "date": "2026.12.22",
+    "time": "17:26"
+   },
+   {
+    "nick": "부실문닫고가",
+    "text": "올해도 제작 같이 해 준 친구들 고맙다!",
+    "likes": 5,
+    "date": "2026.12.22",
+    "time": "17:31"
+   },
+   {
+    "nick": "내년엔지각금지",
+    "text": "부장님 수고하셨어요!",
+    "likes": 4,
+    "date": "2026.12.22",
+    "time": "17:36"
+   }
+  ]
+ },
+ {
+  "date": "2026.12.15",
+  "time": "21:08",
+  "nick": "초코우유파",
+  "title": "올해의 한 컷 투표했냐",
+  "body": "후보 10장 중에 체육대회 사진이랑 바다 사진 진짜 못 고르겠음",
+  "likes": 29,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "광각좋음",
+    "text": "난 바다",
+    "likes": 3,
+    "date": "2026.12.15",
+    "time": "21:14"
+   },
+   {
+    "nick": "급식충전중",
+    "text": "난 응원전 사진 ㅋㅋㅋㅋ 우리 반이었어",
+    "likes": 4,
+    "date": "2026.12.15",
+    "time": "21:20"
+   },
+   {
+    "nick": "흐린날좋아",
+    "text": "제목 안 보고 사진만 보고 고름",
+    "likes": 3,
+    "date": "2026.12.15",
+    "time": "21:26"
+   }
+  ]
+ },
+ {
+  "date": "2026.11.23",
+  "time": "20:47",
+  "nick": "조리개잠가",
+  "title": "가을 출사 사진 색감 좋다",
+  "body": "불 켜진 항구 사진 보고 나도 밤에 카메라 들고 나가고 싶어짐. 셔터속도 어떻게 맞춘 건지 궁금",
+  "likes": 20,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "바다수영중",
+    "text": "흔들리지 않게 지지할 곳에 올려 두고 찍으면 좋아.",
+    "likes": 6,
+    "date": "2026.11.23",
+    "time": "20:51"
+   },
+   {
+    "nick": "조리개잠가",
+    "text": "오 꿀팁 ㄱㅅ",
+    "likes": 2,
+    "date": "2026.11.23",
+    "time": "20:55"
+   }
+  ],
+  "photos": [
+   3
+  ]
+ },
+ {
+  "date": "2026.11.08",
+  "time": "14:33",
+  "nick": "콘센트찾아",
+  "title": "축제 사진 인화 목록 보고 놀람",
+  "body": "주말에도 인화 수가 조금씩 올라가는 게 신기해. 같은 사진 여러 장 신청해도 되는 거임?",
+  "likes": 72,
+  "dislikes": 4,
+  "comments": [
+   {
+    "nick": "무슨렌즈쓰세요",
+    "text": "친구들끼리 한꺼번에 사는 것도 있지 않나",
+    "likes": 9,
+    "date": "2026.11.08",
+    "time": "14:38"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "수량 선택해서 신청하면 돼. 구매자 수랑은 별개야.",
+    "likes": 27,
+    "date": "2026.11.08",
+    "time": "14:43"
+   },
+   {
+    "nick": "콘센트찾아",
+    "text": "아 그렇구나",
+    "likes": 2,
+    "date": "2026.11.08",
+    "time": "14:48"
+   },
+   {
+    "nick": "매점줄세번째",
+    "text": "다들 책상에 붙여 두겠지 ㅋㅋ",
+    "likes": 6,
+    "date": "2026.11.08",
+    "time": "14:53"
+   }
+  ]
+ },
+ {
+  "date": "2026.11.03",
+  "time": "17:53",
+  "nick": "바닷가의자",
+  "title": "해온제 사진 떴는데 사진부 단체사진도 있음",
+  "body": "부스 닫고 다 같이 찍은 거 완전 청춘물이잖아. 올해 들어온 1학년들도 다 있었네ㅋㅋ",
+  "likes": 102,
+  "dislikes": 2,
+  "comments": [
+   {
+    "nick": "초코우유파",
+    "text": "그 사진 보고 바로 인화 신청함",
+    "likes": 23,
+    "date": "2026.11.03",
+    "time": "17:59"
+   },
+   {
+    "nick": "온기수집",
+    "text": "갤러리 제목 '사진부도 한 장!' 맞지?",
+    "likes": 8,
+    "date": "2026.11.03",
+    "time": "18:05"
+   },
+   {
+    "nick": "바닷가의자",
+    "text": "응 그거!",
+    "likes": 4,
+    "date": "2026.11.03",
+    "time": "18:11"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "감사합니다^^ 저희도 가끔 카메라 앞에 섭니다",
+    "likes": 31,
+    "date": "2026.11.03",
+    "time": "18:17"
+   },
+   {
+    "nick": "구장끝나고",
+    "text": "누가 올렸냐",
+    "likes": 22,
+    "date": "2026.11.03",
+    "time": "18:23"
+   },
+   {
+    "nick": "필름한롤",
+    "text": "도현 선배 사진이에요ㅋㅋ",
+    "likes": 13,
+    "date": "2026.11.03",
+    "time": "18:29"
+   }
+  ],
+  "photos": [
+   9
+  ]
+ },
+ {
+  "date": "2026.11.03",
+  "time": "12:38",
+  "nick": "체육복주머니",
+  "title": "축제에 찍힌 사진 감사인사",
+  "body": "공연 끝나고 친구들한테 인사하는 순간을 찍어 주셨더라고요. 무대 위 사진 말고 이런 사진도 있어서 좋아요!",
+  "likes": 48,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "장비는제자리",
+    "text": "다행이네. 좋은 추억으로 남았으면 좋겠다.",
+    "likes": 11,
+    "date": "2026.11.03",
+    "time": "12:42"
+   },
+   {
+    "nick": "커튼사이",
+    "text": "그런 사진은 진짜 나중에 더 고마울 듯",
+    "likes": 6,
+    "date": "2026.11.03",
+    "time": "12:46"
+   }
+  ]
+ },
+ {
+  "date": "2026.10.31",
+  "time": "18:15",
+  "nick": "매점줄세번째",
+  "title": "윤슬 즉석사진관 사람 왜 이렇게 많았음ㅋㅋ",
+  "body": "친구랑 가서 줄 서는데 앞에 또 아는 애들 나옴 ㅋㅋㅋ 그래도 사진 너무 잘 찍어 줘서 맘에 듦",
+  "likes": 86,
+  "dislikes": 3,
+  "comments": [
+   {
+    "nick": "창가자리원함",
+    "text": "나 2번 감. 첫 번째랑 다른 친구랑 찍으려고",
+    "likes": 18,
+    "date": "2026.10.31",
+    "time": "18:20"
+   },
+   {
+    "nick": "별관계단두칸",
+    "text": "촬영할 때 다들 자연스럽게 웃게 해 주더라",
+    "likes": 8,
+    "date": "2026.10.31",
+    "time": "18:25"
+   },
+   {
+    "nick": "부실문닫고가",
+    "text": "기다려 준 사람들 다들 고마워요!",
+    "likes": 21,
+    "date": "2026.10.31",
+    "time": "18:30"
+   },
+   {
+    "nick": "심해잠수중",
+    "text": "나중에 또 했으면",
+    "likes": 9,
+    "date": "2026.10.31",
+    "time": "18:35"
+   }
+  ]
+ },
+ {
+  "date": "2026.10.29",
+  "time": "20:10",
+  "nick": "소원은내일휴업",
+  "title": "윤슬 즉석사진 같이 찍으면 크리스마스 전에 사귄다는 거",
+  "body": "고학년 친구한테 들었는데 진짜 해온에 이런 소문 있음? 내일 그냥 친구랑 가기로 했는데 갑자기 신경 쓰임",
+  "likes": 67,
+  "dislikes": 7,
+  "comments": [
+   {
+    "nick": "쪽지접기",
+    "text": "작년에도 그런 얘기 있었던 것 같음ㅋㅋ",
+    "likes": 12,
+    "date": "2026.10.29",
+    "time": "20:16"
+   },
+   {
+    "nick": "급식충전중",
+    "text": "사진 찍는다고 없던 애정이 생기냐",
+    "likes": 32,
+    "date": "2026.10.29",
+    "time": "20:22"
+   },
+   {
+    "nick": "아이스티얼음만",
+    "text": "그냥 재미로 하는 말이겠지",
+    "likes": 19,
+    "date": "2026.10.29",
+    "time": "20:28"
+   },
+   {
+    "nick": "소원은내일휴업",
+    "text": "당연히 믿는 건 아닌데 재미있어서",
+    "likes": 6,
+    "date": "2026.10.29",
+    "time": "20:34"
+   },
+   {
+    "nick": "부실문닫고가",
+    "text": "친구끼리도 편하게 놀러 오세요~",
+    "likes": 20,
+    "date": "2026.10.29",
+    "time": "20:40"
+   }
+  ]
+ },
+ {
+  "date": "2026.10.27",
+  "time": "19:47",
+  "nick": "별관4층가봤다",
+  "title": "해온제 윤슬 부스 꼭 가야지",
+  "body": "작년에도 즉석사진 친구랑 찍었는데 이번에는 동아리 애들이 어떻게 꾸밀지 궁금하다",
+  "likes": 43,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "민트샤프",
+    "text": "공연 전에 가야겠다",
+    "likes": 5,
+    "date": "2026.10.27",
+    "time": "19:51"
+   },
+   {
+    "nick": "소금빵좋아",
+    "text": "이번에도 열어 주니까 좋음ㅠ",
+    "likes": 5,
+    "date": "2026.10.27",
+    "time": "19:55"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "줄 질서만 잘 지켜 주시면 감사하겠습니다!",
+    "likes": 10,
+    "date": "2026.10.27",
+    "time": "19:59"
+   }
+  ]
+ },
+ {
+  "date": "2026.10.07",
+  "time": "20:56",
+  "nick": "우유팩접기",
+  "title": "축제 사진 찍는 분들 준비부터 찍나요",
+  "body": "부스 만들 때 단체사진 한 장 부탁해도 되는지 궁금해요",
+  "likes": 24,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "필름한롤",
+    "text": "운영진한테 미리 물어보는 게 좋을 듯",
+    "likes": 3,
+    "date": "2026.10.07",
+    "time": "21:01"
+   },
+   {
+    "nick": "부실문닫고가",
+    "text": "동선이랑 시간 맞으면 가능해. 부실로 와서 얘기해 줘!",
+    "likes": 7,
+    "date": "2026.10.07",
+    "time": "21:06"
+   }
+  ]
+ },
+ {
+  "date": "2026.09.23",
+  "time": "18:22",
+  "nick": "구름몇개",
+  "title": "수학여행 사진 콘테스트 참가했는데 결과 옴",
+  "body": "처음 출품이라 긴장했는데 친구들이 응원해줘서 좋았어 ㅋㅋㅋ 다들 사진 다양하게 찍었더라.",
+  "likes": 36,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "바다보고싶다",
+    "text": "축하한다!!",
+    "likes": 4,
+    "date": "2026.09.23",
+    "time": "18:28"
+   },
+   {
+    "nick": "구름몇개",
+    "text": "선정된 건 아니지만 ㅎㅎ 다음에 또 해볼래",
+    "likes": 5,
+    "date": "2026.09.23",
+    "time": "18:34"
+   },
+   {
+    "nick": "달고나필름",
+    "text": "도전한 게 대단하지",
+    "likes": 6,
+    "date": "2026.09.23",
+    "time": "18:40"
+   }
+  ]
+ },
+ {
+  "date": "2026.09.11",
+  "time": "16:40",
+  "nick": "노을저장소",
+  "title": "수학여행 콘테스트 폰카도 되는 거죠",
+  "body": "공지 읽었는데 제목 어떻게 정할지 고민임 ㅠ 그냥 여행지 바다 사진인데",
+  "likes": 16,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "광각좋음",
+    "text": "폰카도 됨! 사진이 좋으면 되는 거지",
+    "likes": 5,
+    "date": "2026.09.11",
+    "time": "16:44"
+   },
+   {
+    "nick": "노을저장소",
+    "text": "오 좋다 도전해 봐야지",
+    "likes": 1,
+    "date": "2026.09.11",
+    "time": "16:48"
+   }
+  ]
+ },
+ {
+  "date": "2026.09.05",
+  "time": "11:30",
+  "nick": "버스맨뒷자리",
+  "title": "수학여행 단체사진 우리 반 왜 저러냐",
+  "body": "찍을 때 다들 장난치더니 ㅋㅋㅋㅋ 이게 몇 년 뒤에 보면 추억이겠지",
+  "likes": 29,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "내년엔지각금지",
+    "text": "너 손 이상하게 들고 있던 거 봄",
+    "likes": 7,
+    "date": "2026.09.05",
+    "time": "11:35"
+   },
+   {
+    "nick": "버스맨뒷자리",
+    "text": "쉿",
+    "likes": 3,
+    "date": "2026.09.05",
+    "time": "11:40"
+   },
+   {
+    "nick": "필름한롤",
+    "text": "오히려 그런 게 더 잘 남더라",
+    "likes": 2,
+    "date": "2026.09.05",
+    "time": "11:45"
+   }
+  ]
+ },
+ {
+  "date": "2026.08.24",
+  "time": "17:16",
+  "nick": "보조배터리99",
+  "title": "카메라 배터리가 너무 빨리 닳아요",
+  "body": "여행 때 사진 많이 찍고 싶은데 중고카메라라 그런가ㅠ 예비 배터리 가져가야겠지?",
+  "likes": 11,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "장비는제자리",
+    "text": "기종에 맞는 예비 배터리 준비하는 게 좋아. 완충 상태도 확인하고.",
+    "likes": 4,
+    "date": "2026.08.24",
+    "time": "17:22"
+   },
+   {
+    "nick": "보조배터리99",
+    "text": "감사합니다!",
+    "likes": 1,
+    "date": "2026.08.24",
+    "time": "17:28"
+   }
+  ]
+ },
+ {
+  "date": "2026.07.13",
+  "time": "20:56",
+  "nick": "하늘은파랑",
+  "title": "바닷가 여름 출사 사진 미쳤다",
+  "body": "올해부터 갤러리에 신입 부원들 사진도 많이 올라오는 것 같음. 각자 느낌 다른 게 재밌어.",
+  "likes": 28,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "광각좋음",
+    "text": "해변 사진 색 예쁜 거 인정",
+    "likes": 4,
+    "date": "2026.07.13",
+    "time": "21:00"
+   },
+   {
+    "nick": "파란셔츠",
+    "text": "인물 사진이랑 풍경 사진 보면 찍은 사람 대충 알겠더라",
+    "likes": 13,
+    "date": "2026.07.13",
+    "time": "21:04"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "그렇죠? 아주 다양한 취향의 부원들입니다ㅋㅋ",
+    "likes": 7,
+    "date": "2026.07.13",
+    "time": "21:08"
+   }
+  ],
+  "photos": [
+   5
+  ]
+ },
+ {
+  "date": "2026.06.18",
+  "time": "18:10",
+  "nick": "졸린토끼",
+  "title": "{{B}} 사진은 표정이 되게 자연스럽게 나오는 듯",
+  "body": "친구가 체육대회 때 자기 사진 인화했는데 웃는 순간이 진짜 잘 찍혔더라. 비결이 뭐임",
+  "likes": 31,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "초점이탈",
+    "text": "진짜로 카메라 의식 안 할 때 찍는 것 같음",
+    "likes": 5,
+    "date": "2026.06.18",
+    "time": "18:15"
+   },
+   {
+    "nick": "구장끝나고",
+    "text": "표정 편할 때 찍는 거지.",
+    "likes": 13,
+    "date": "2026.06.18",
+    "time": "18:20"
+   },
+   {
+    "nick": "졸린토끼",
+    "text": "헉 본인? 감사합니다",
+    "likes": 9,
+    "date": "2026.06.18",
+    "time": "18:25"
+   },
+   {
+    "nick": "창가자리원함",
+    "text": "답변 짧은 거 웃김",
+    "likes": 7,
+    "date": "2026.06.18",
+    "time": "18:30"
+   }
+  ]
+ },
+ {
+  "date": "2026.06.08",
+  "time": "20:41",
+  "nick": "버튼반만",
+  "title": "인화 신청 안 되는 사진 질문",
+  "body": "갤러리에 전시 전용이라고 써 있으면 인화는 아예 못 하는 건가요?",
+  "likes": 18,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "버그퇴치중",
+    "text": "응! 올리는 데 동의한 거랑 인화에 동의한 건 별개라서 그래. 신청 가능한 사진만 골라 줘.",
+    "likes": 12,
+    "date": "2026.06.08",
+    "time": "20:47"
+   },
+   {
+    "nick": "버튼반만",
+    "text": "오 이제 알았어요",
+    "likes": 2,
+    "date": "2026.06.08",
+    "time": "20:53"
+   }
+  ]
+ },
+ {
+  "date": "2026.05.19",
+  "time": "08:16",
+  "nick": "체육복주머니",
+  "title": "결승전 사진 건져서 기분 좋다",
+  "body": "축구하느라 친구들 경기 사진 못 찍었는데 윤슬에서 올려 줘서 단톡에 난리남ㅋㅋ",
+  "likes": 65,
+  "dislikes": 2,
+  "comments": [
+   {
+    "nick": "급식충전중",
+    "text": "농구 쪽도 애들 표정 진짜 잘 나옴",
+    "likes": 13,
+    "date": "2026.05.19",
+    "time": "08:20"
+   },
+   {
+    "nick": "파란셔츠",
+    "text": "양쪽 동시에 찍느라 바빴겠다",
+    "likes": 11,
+    "date": "2026.05.19",
+    "time": "08:24"
+   },
+   {
+    "nick": "구장끝나고",
+    "text": "고마워.",
+    "likes": 14,
+    "date": "2026.05.19",
+    "time": "08:28"
+   },
+   {
+    "nick": "부실문닫고가",
+    "text": "다들 경기 수고했어!",
+    "likes": 7,
+    "date": "2026.05.19",
+    "time": "08:32"
+   }
+  ],
+  "photos": [
+   6
+  ]
+ },
+ {
+  "date": "2026.05.15",
+  "time": "19:32",
+  "nick": "반티검정",
+  "title": "체육대회 즉석사진 잘 나와서 자랑하고 싶다",
+  "body": "친구들 얼굴 다 웃고 있어서 너무 귀여움. 기다리면서 친구들 더 많이 만난 것도 웃겼어",
+  "likes": 48,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "별관계단두칸",
+    "text": "우리 반도 우르르 찍음",
+    "likes": 8,
+    "date": "2026.05.15",
+    "time": "19:37"
+   },
+   {
+    "nick": "급식충전중",
+    "text": "내 사진은 더워서 빨개짐ㅋㅋㅋ",
+    "likes": 4,
+    "date": "2026.05.15",
+    "time": "19:42"
+   },
+   {
+    "nick": "소금빵좋아",
+    "text": "사진부 고생 많았겠다",
+    "likes": 7,
+    "date": "2026.05.15",
+    "time": "19:47"
+   }
+  ]
+ },
+ {
+  "date": "2026.05.11",
+  "time": "19:26",
+  "nick": "운동화한짝",
+  "title": "체육대회 사진관 하는 거 맞음?",
+  "body": "반티 입고 단체로 찍고 싶은데 공지 올라온 거 보면 되나요!",
+  "likes": 21,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "부실문닫고가",
+    "text": "맞아. 현장 안내해 줄게!",
+    "likes": 5,
+    "date": "2026.05.11",
+    "time": "19:32"
+   },
+   {
+    "nick": "운동화한짝",
+    "text": "야호",
+    "likes": 2,
+    "date": "2026.05.11",
+    "time": "19:38"
+   }
+  ]
+ },
+ {
+  "date": "2026.04.13",
+  "time": "18:02",
+  "nick": "벚꽃잎붙음",
+  "title": "소풍 갤러리 새로 올라왔어요",
+  "body": "버스 타기 전 꽃잎 떨어지는 사진 예쁘다 ㅠ 낼 친구들한테 알려줘야지",
+  "likes": 17,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "달고나필름",
+    "text": "내 배경화면 각",
+    "likes": 3,
+    "date": "2026.04.13",
+    "time": "18:06"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "감사합니다~!",
+    "likes": 6,
+    "date": "2026.04.13",
+    "time": "18:10"
+   }
+  ],
+  "photos": [
+   7
+  ]
+ },
+ {
+  "date": "2026.04.03",
+  "time": "21:50",
+  "nick": "창가자리원함",
+  "title": "올해 1학년 부원들 사진 스타일 다 다르다",
+  "body": "아직 사진 몇 장 밖에 못 봤는데 풍경이랑 인물, 친구들 자연스럽게 찍힌 사진이 완전 다른 느낌이라 재밌네",
+  "likes": 22,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "필름한롤",
+    "text": "구도랑 색감 취향이 다르니까 보는 재미 있음",
+    "likes": 4,
+    "date": "2026.04.03",
+    "time": "21:55"
+   },
+   {
+    "nick": "초점이탈",
+    "text": "하나씩 올라올 때마다 너무 잘 찍어서 부러움",
+    "likes": 5,
+    "date": "2026.04.03",
+    "time": "22:00"
+   },
+   {
+    "nick": "버그퇴치중",
+    "text": "다들 열심히 찍겠습니다ㅋㅋ",
+    "likes": 8,
+    "date": "2026.04.03",
+    "time": "22:05"
+   }
+  ]
+ },
+ {
+  "date": "2026.03.16",
+  "time": "17:58",
+  "nick": "사진한장만",
+  "title": "올해 신입 부원들도 잘 부탁드립니다!",
+  "body": "동아리 합격해서 기뻐요. 카메라는 아직 잘 모르지만 사진 열심히 찍고 싶습니다.",
+  "likes": 13,
+  "dislikes": 1,
+  "comments": [
+   {
+    "nick": "장비는제자리",
+    "text": "환영해. 장비 모르면 언제든 물어봐.",
+    "likes": 5,
+    "date": "2026.03.16",
+    "time": "18:04"
+   },
+   {
+    "nick": "필름한롤",
+    "text": "축하해!!",
+    "likes": 3,
+    "date": "2026.03.16",
+    "time": "18:10"
+   }
+  ]
+ },
+ {
+  "date": "2026.03.09",
+  "time": "20:10",
+  "nick": "클릭한번",
+  "title": "동아리 모집 시작했네요",
+  "body": "사진부 작년부터 궁금했는데 올해 신청해 보려고 합니다. 면접 보고 오신 분 긴장 많이 하셨어요?",
+  "likes": 8,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "부실문닫고가",
+    "text": "편하게 와. 사진 좋아하는 마음 있으면 충분해!",
+    "likes": 4,
+    "date": "2026.03.09",
+    "time": "20:14"
+   },
+   {
+    "nick": "클릭한번",
+    "text": "감사합니다!",
+    "likes": 1,
+    "date": "2026.03.09",
+    "time": "20:18"
+   }
+  ]
+ },
+ {
+  "date": "2025.12.23",
+  "time": "17:16",
+  "nick": "필름감기",
+  "title": "올해 사진집 신청했어요",
+  "body": "해온, 그해의 기록 표지 예쁘네요. 연말에 이렇게 사진집 나오는 게 좋습니다.",
+  "likes": 10,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "달고나필름",
+    "text": "저도 신청했어요",
+    "likes": 2,
+    "date": "2025.12.23",
+    "time": "17:21"
+   },
+   {
+    "nick": "렌즈캡잃어버림",
+    "text": "올해 사진들 잘 봤습니다!",
+    "likes": 1,
+    "date": "2025.12.23",
+    "time": "17:26"
+   }
+  ]
+ },
+ {
+  "date": "2025.10.31",
+  "time": "19:02",
+  "nick": "하교하고싶다",
+  "title": "축제 사진은 언제 올라오나요?",
+  "body": "사진부에서 찍어 주신 사진 확인하고 싶어요. 단체사진도요!",
+  "likes": 12,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "느린셔터",
+    "text": "조금 기다리면 갤러리에 올라오지 않을까요?",
+    "likes": 2,
+    "date": "2025.10.31",
+    "time": "19:08"
+   }
+  ]
+ },
+ {
+  "date": "2025.05.20",
+  "time": "17:23",
+  "nick": "밤하늘필름",
+  "title": "촬영 장비 질문 있어요",
+  "body": "움직이는 사람 사진이 너무 흔들려요. 초점 잡고 셔터속도를 올리는 게 좋겠죠?",
+  "likes": 5,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "광각좋음",
+    "text": "네, 충분히 밝으면 셔터 빠르게 설정하고 찍어 보세요.",
+    "likes": 2,
+    "date": "2025.05.20",
+    "time": "17:27"
+   },
+   {
+    "nick": "밤하늘필름",
+    "text": "감사합니다!",
+    "likes": 0,
+    "date": "2025.05.20",
+    "time": "17:31"
+   }
+  ]
+ },
+ {
+  "date": "2024.12.20",
+  "time": "18:07",
+  "nick": "렌즈캡잃어버림",
+  "title": "올해 연간사진집 봤는데 좋네요",
+  "body": "한 해의 온도 제목처럼 노을 사진이 기억에 남아요. 내년에도 기대합니다!",
+  "likes": 7,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "달고나필름",
+    "text": "저도요",
+    "likes": 1,
+    "date": "2024.12.20",
+    "time": "18:12"
+   }
+  ]
+ },
+ {
+  "date": "2024.06.03",
+  "time": "15:14",
+  "nick": "느린셔터",
+  "title": "필름카메라 현상 어디서 하세요?",
+  "body": "요즘 사진 찍어 볼까 하는데 현상해 주는 곳 아시면 추천 부탁드려요.",
+  "likes": 3,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "필름감기",
+    "text": "학교 근처 사진관에 먼저 문의해 보세요.",
+    "likes": 1,
+    "date": "2024.06.03",
+    "time": "15:20"
+   }
+  ]
+ },
+ {
+  "date": "2023.09.14",
+  "time": "16:20",
+  "nick": "구름몇개",
+  "title": "수평선 찍을 때 좋은 시간대 있나요",
+  "body": "해 질 때 바다가 예뻐서 카메라 처음 가져가 보려고 합니다.",
+  "likes": 4,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "느린셔터",
+    "text": "해 지기 30분쯤 전에 가서 천천히 기다려 봐요.",
+    "likes": 2,
+    "date": "2023.09.14",
+    "time": "16:24"
+   }
+  ]
+ },
+ {
+  "date": "2022.12.22",
+  "time": "17:33",
+  "nick": "기억한컷",
+  "title": "사진집 받았습니다",
+  "body": "윤슬이 담은 해온 사진집 받았는데 바다 사진이 특히 좋네요. 올해도 고생하셨어요!",
+  "likes": 6,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "필름감기",
+    "text": "잘 봐 주셔서 감사합니다.",
+    "likes": 1,
+    "date": "2022.12.22",
+    "time": "17:38"
+   }
+  ]
+ },
+ {
+  "date": "2021.04.15",
+  "time": "16:54",
+  "nick": "작은카메라",
+  "title": "사진 처음 찍는데 질문",
+  "body": "카메라 자동 모드로만 찍고 있어요. 연습할 때 뭘 먼저 하면 좋을까요?",
+  "likes": 2,
+  "dislikes": 0,
+  "comments": [
+   {
+    "nick": "느린셔터",
+    "text": "일단 같은 곳을 여러 각도에서 많이 찍어 보세요.",
+    "likes": 1,
+    "date": "2021.04.15",
+    "time": "17:00"
+   }
+  ]
+ },
+ {
+  "date": "2020.10.28",
+  "time": "17:11",
+  "nick": "교정산책",
+  "title": "학교 단풍 너무 예뻐요",
+  "body": "구관 앞 단풍 떨어지는 길이 예뻐서 사진 찍었어요. 날 더 추워지기 전에 한번 가 보세요.",
+  "likes": 1,
+  "dislikes": 0,
+  "comments": []
+ }
+].map(p=>({...p,title:castText(p.title),body:castText(p.body),comments:p.comments.map(c=>({...c,text:castText(c.text)}))}))
 const notices=[
  {
   "date": "2027.03.15",
@@ -321,10 +1859,71 @@ function showNotice(i){
  pop(`<article class="notice-content"><p class="notice-meta"><span>${n.category}</span><time datetime="${n.date.replaceAll('.','-')}">${n.date}</time><span>윤슬 운영진</span></p><h2>${esc(n.title)}</h2><div class="notice-body">${fmt(n.body.split('\n\n'),p=>`<p>${esc(p)}</p>`)}</div>${extra?`<div class="notice-extra">${extra}</div>`:''}</article>`)
  modal.className=calendarNotice?'notice-dialog schedule-dialog':'notice-dialog'
 }
+let boardYear='전체',boardSort='latest',boardPage=0,boardQuery=''
+function boardStats(i){
+ const p=posts[i],d=db['b'+i]||{}
+ return {likes:p.likes+(d.vote===1?1:0),dislikes:p.dislikes+(d.vote===-1?1:0),comments:p.comments.length+(d.comments||[]).length}
+}
+function boardSortIds(){
+ return posts.map((p,i)=>i).sort((a,b)=>`${posts[b].date} ${posts[b].time}`.localeCompare(`${posts[a].date} ${posts[a].time}`))
+}
+function boardSet(which,value){
+ if(which==='year')boardYear=value
+ if(which==='sort')boardSort=value
+ boardPage=0;render()
+}
+function boardFind(e){e.preventDefault();boardQuery=e.target.term.value.trim();boardPage=0;render()}
+function boardClear(){boardQuery='';boardPage=0;render()}
+function boardStep(n){boardPage=n;render();document.querySelector('.board-toolbar')?.scrollIntoView?.({block:'start'})}
+function boardListing(){
+ const query=boardQuery.toLocaleLowerCase();
+ let ids=boardSortIds().filter(i=>{
+  const p=posts[i],year=p.date.slice(0,4)
+  return (boardYear==='전체'||boardYear==='이전'&&year<'2026'||year===boardYear)&&(!query||`${p.title} ${p.body} ${p.nick}`.toLocaleLowerCase().includes(query))
+ })
+ if(boardSort==='likes')ids.sort((a,b)=>boardStats(b).likes-boardStats(a).likes)
+ if(boardSort==='comments')ids.sort((a,b)=>boardStats(b).comments-boardStats(a).comments)
+ const pageSize=12,totalPages=Math.max(1,Math.ceil(ids.length/pageSize));boardPage=Math.min(boardPage,totalPages-1)
+ const current=ids.slice(boardPage*pageSize,(boardPage+1)*pageSize)
+ const filter=fmt([['전체','전체'],['2027','2027년'],['2026','2026년'],['이전','2020–2025년']],([year,label])=>btn(label,`boardSet('year','${year}')`,boardYear===year?'chip on':'chip'))
+ return `<div class="board-toolbar"><div class="board-filter-row"><div class="row" role="group" aria-label="게시글 연도">${filter}</div><select aria-label="정렬" onchange="boardSet('sort',this.value)"><option value="latest"${boardSort==='latest'?' selected':''}>최신순</option><option value="likes"${boardSort==='likes'?' selected':''}>좋아요순</option><option value="comments"${boardSort==='comments'?' selected':''}>댓글순</option></select></div><form class="board-search" onsubmit="boardFind(event)"><input type="search" name="term" aria-label="게시글 검색" placeholder="제목 · 내용 · 닉네임 검색" value="${boardAttr(boardQuery)}"><button type="submit" class="chip">검색</button>${boardQuery?btn('초기화','boardClear()'):''}</form><p class="board-result-count">게시글 ${ids.length}개</p></div><div class="board-table"><div class="board-table-head"><span>제목</span><span>닉네임</span><span>등록일</span><span>좋아요</span><span>댓글</span></div>${current.length?fmt(current,i=>{const p=posts[i],s=boardStats(i);return btn(`<strong>${esc(p.title)}</strong><span class="board-row-author">${esc(p.nick)}${p.nick==='버그퇴치중'?'<small class="board-admin">관리자</small>':''}</span><time datetime="${p.date.replaceAll('.','-')}T${p.time}">${p.date}</time><span class="board-row-likes" aria-label="좋아요 ${s.likes}개">♡ ${s.likes}</span><span class="board-row-comments" aria-label="댓글 ${s.comments}개">${s.comments}</span>`,`post(${i})`,'board-row')}):'<p class="board-empty">검색 결과가 없습니다.</p>'}</div>${totalPages>1?`<div class="board-pagination" role="group" aria-label="게시글 페이지">${fmt(Array.from({length:totalPages},(_,i)=>i),n=>btn(String(n+1),`boardStep(${n})`,boardPage===n?'chip on':'chip'))}</div>`:''}`
+}
+function boardAttr(value){return esc(value??'').replaceAll('"','&quot;').replaceAll("'","&#39;")}
+function boardComments(i){
+ const d=reactions('b'+i),p=posts[i],stats=boardStats(i)
+ const comments=[...p.comments,...(d.comments||[]).map(c=>typeof c==='string'?{nick:'나',text:c,likes:0,own:true}:({...c,likes:0,own:true}))]
+ const html=fmt(comments,(c,j)=>{
+  const liked=!!d.commentVotes?.[j],mine=c.own?'내 댓글':`${esc(c.date===p.date?c.time:c.date+' '+c.time)}`
+  return `<article class="board-comment"><div class="board-comment-meta"><b>${esc(c.nick)}</b>${!c.own&&c.nick==='버그퇴치중'?'<span class="board-admin">관리자</span>':''}<span class="board-comment-time">${mine}</span><button type="button" class="board-comment-like${liked?' is-liked':''}" aria-pressed="${liked}" aria-label="댓글 좋아요 ${c.likes+(liked?1:0)}" onclick="boardLikeComment(${i},${j})">♡ ${c.likes+(liked?1:0)}</button></div><p>${esc(c.text)}</p></article>`
+ })
+ return `<div class="board-votes"><button type="button" class="chip board-vote${d.vote===1?' on':''}" aria-pressed="${d.vote===1}" onclick="boardVote(${i},1)">♡ 좋아요 ${stats.likes}</button><button type="button" class="chip board-vote${d.vote===-1?' on':''}" aria-pressed="${d.vote===-1}" onclick="boardVote(${i},-1)">싫어요 ${stats.dislikes}</button></div><section class="board-comments"><h3>댓글 <span>${stats.comments}</span></h3>${html||'<p class="hint">아직 댓글이 없습니다.</p>'}<form class="board-comment-form" onsubmit="boardComment(event,${i})"><input name="nickname" aria-label="닉네임" maxlength="24" placeholder="닉네임" value="${boardAttr(db.boardNickname||'')}" required><textarea name="msg" aria-label="댓글" maxlength="250" rows="3" placeholder="댓글을 입력해 주세요." required></textarea><div class="board-comment-actions"><small>댓글과 반응은 이 브라우저에만 저장됩니다.</small><button type="submit" class="solid">댓글 등록</button></div></form></section>`
+}
+function boardRefresh(i,scroll){
+ if(['#board','#home',''].includes(location.hash))render()
+ post(i)
+ if(scroll==='end')modal.scrollTop=modal.scrollHeight
+ else if(typeof scroll==='number')modal.scrollTop=scroll
+}
+function boardVote(i,v){
+ const d=reactions('b'+i);d.vote=d.vote===v?0:v;const pos=modal.scrollTop;save();boardRefresh(i,pos)
+}
+function boardLikeComment(i,j){
+ const d=reactions('b'+i);d.commentVotes||={};d.commentVotes[j]=!d.commentVotes[j];const pos=modal.scrollTop;save();boardRefresh(i,pos)
+}
+function boardComment(e,i){
+ e.preventDefault()
+ const nick=e.target.nickname.value.trim().slice(0,24),msg=e.target.msg.value.trim().slice(0,250)
+ if(!nick||!msg)return
+ if(nick==='버그퇴치중'){alert('다른 닉네임을 선택해 주세요.');return}
+ db.boardNickname=nick;reactions('b'+i).comments.push({nick,text:msg});save();boardRefresh(i,'end')
+}
 function post(i,notice=false){
  if(notice){showNotice(i);return}
- const [title,date,body,comments]=posts[i]
- pop(`<small>2027.${date}　·　익명</small><h2>${title}</h2><div class="note">${body}</div>${i===0?'<div class="row">'+btn('1초 전','photo(11)')+btn('뒤돌아본 순간','photo(10)')+'</div>':''}${talk('b'+i,comments)}`)
+ const p=posts[i]
+ if(!p)return
+ const media=p.photos?.length?`<div class="row board-related">${fmt(p.photos,j=>shots[j]?btn(`${esc(shots[j][1])} ↗`,`photo(${j})`):'')}</div>`:''
+ pop(`<article class="board-detail"><h2>${esc(p.title)}</h2><div class="board-post-meta"><b>${esc(p.nick)}</b>${p.nick==='버그퇴치중'?'<span class="board-admin">관리자</span>':''}<time datetime="${p.date.replaceAll('.','-')}T${p.time}">${p.date} ${p.time}</time></div><div class="board-post-body">${esc(p.body)}</div>${media}${boardComments(i)}</article>`)
+ modal.className='board-dialog'
 }
 let noticeYear='전체'
 function noticeList(){
@@ -332,7 +1931,11 @@ function noticeList(){
  const filter=fmt(['전체',...years],year=>btn(year==='전체'?'전체':year+'년',`noticeYear='${year}';render()`,noticeYear===year?'chip on':'chip'))
  return `<div class="notice-toolbar"><div class="row" role="group" aria-label="연도별 공지">${filter}</div></div>${fmt(years.filter(y=>noticeYear==='전체'||noticeYear===y),year=>`<section class="notice-section"><h2>${year}년</h2><div class="notice-table"><div class="notice-table-head"><span>분류</span><span>제목</span><span>등록일</span></div>${fmt(notices.map((n,i)=>({n,i})).filter(({n})=>n.date.startsWith(year)),({n,i})=>btn(`<span class="notice-category">${esc(n.category)}</span><strong>${esc(n.title)}</strong><time datetime="${n.date.replaceAll('.','-')}">${n.date}</time><span class="notice-arrow" aria-hidden="true">›</span>`,`post(${i},true)`,'notice-row'))}</div></section>`)}`
 }
-function list(notice=false,limit=10){return notice?noticeList():fmt(posts.slice(0,limit),([t,d],i)=>btn(`<small>${d}</small>${t}<span>↗</span>`,'post('+i+',false)','line'))}
+function list(notice=false,limit=null){
+ if(notice)return noticeList()
+ if(limit===null)return boardListing()
+ return fmt(boardSortIds().slice(0,limit),i=>{const p=posts[i],s=boardStats(i);return btn(`<small>${p.date.slice(5)}</small><span class="home-board-title">${esc(p.title)}</span><span class="home-board-count">[${s.comments}]</span>`,`post(${i},false)`,'line home-board-line')})
+}
 const number=i=>'YS-'+shots[i][2].replaceAll('.','')+'-'+String(i+1).padStart(2,'0')
 function photo(i){
  const [img,t,d,k,ev,note]=shots[i]
