@@ -120,7 +120,10 @@ function gallery(){
  function score(i){const d=reactions('p'+i);return sort===1?3*i+(d.vote===1):d.comments.length+(i===4?2:0)}
  return `<div class="row"><select aria-label="행사별" onchange="eventType=this.selectedOptions[0].text;render()">${options(events,events.indexOf(eventType))}</select><select aria-label="촬영자" onchange="person=this.value-1;render()">${options(['모든 촬영자',...names],person+1)}</select><select aria-label="정렬" onchange="sort=+this.value;render()">${options(['최신순','인기순','댓글순'],sort)}</select></div>${ids.length?tiles(ids):'<p>아직 등록된 사진이 없습니다.</p>'+btn('전체 보기','byMember(-1)')}`
 }
-function cover(i){return `<span class="cover" style="--bg:linear-gradient(140deg,#15375d88,transparent),url(${art([7,4,3,1,2,6,5,0][i])})"><span>YUNSEUL　/　${2020+i}</span><strong>${books[i]}</strong><span>${i===7?'COMING SOON':'해온고등학교 사진부'}</span></span>`}
+function cover(i){
+ const year=2020+i
+ return i<7?`<img class="archive-cover" src="assets/yearbooks/${year}.webp" width="960" height="1440" alt="${year}년 윤슬 연간사진집 《${books[i]}》 표지" loading="lazy" decoding="async">`:`<span class="cover archive-upcoming"><span>YUNSEUL　/　${year}</span><strong>${books[i]}</strong><span>발간 예정</span></span>`
+}
 function book(i){pop(`<div style="max-width:290px;margin:auto">${cover(i)}</div><p>${i===7?'2027년 12월 발간 예정 · 올해의 이야기를 담아가는 중입니다.':(2020+i)+'년 12월 발간 · 윤슬 연간사진집'}</p>${i===7?'':btn('사진집 신청','order('+(shots.length+i)+')')}`)}
 const products=[...shots.map((s,i)=>number(i)+' '+s[1]),...books.slice(0,7).map((v,i)=>(2020+i)+' '+v)]
 const eligible=i=>Number.isInteger(i)&&i>=0&&i<products.length&&(i>=shots.length||printable(i))
@@ -151,7 +154,7 @@ function home(){return `<div class="wrap home">
 
 function render(){
  let page=location.hash.slice(1)
- const views={home,about:()=>`<div class="split about-intro"><img class="print clubroom-photo" src="assets/clubroom-yunseul.webp" alt="바다가 보이는 윤슬 동아리실 전경" width="2048" height="682"><div><h2>우리가 잊어버릴지도 모르는 순간들을 위하여.</h2><p>안녕하세요! 해온고등학교 사진부 윤슬입니다.</p><p>윤슬은 사진을 좋아하는 학생들이 모여 교정의 풍경부터 학교 행사, 친구들과 함께하는 일상까지 각자의 시선으로 기록하는 동아리입니다.</p><p>함께 출사를 다니고 서로의 사진을 나누며, 우리가 담은 순간들을 사진전과 사진집으로 남기고 있습니다.</p><a class="chip" href="#gallery">갤러리 둘러보기 →</a></div></div>`,members,gallery,archive:()=>'<div class="grid">'+fmt(books,(_,i)=>btn(cover(7-i),'book('+(7-i)+')','tile'))+'</div>',store,notice:()=>list(true),board:()=>list(),calendar}
+ const views={home,about:()=>`<div class="split about-intro"><img class="print clubroom-photo" src="assets/clubroom-yunseul.webp" alt="바다가 보이는 윤슬 동아리실 전경" width="2048" height="682"><div><h2>우리가 잊어버릴지도 모르는 순간들을 위하여.</h2><p>안녕하세요! 해온고등학교 사진부 윤슬입니다.</p><p>윤슬은 사진을 좋아하는 학생들이 모여 교정의 풍경부터 학교 행사, 친구들과 함께하는 일상까지 각자의 시선으로 기록하는 동아리입니다.</p><p>함께 출사를 다니고 서로의 사진을 나누며, 우리가 담은 순간들을 사진전과 사진집으로 남기고 있습니다.</p><a class="chip" href="#gallery">갤러리 둘러보기 →</a></div></div>`,members,gallery,archive:()=>'<div class="grid archive-grid">'+fmt(books,(_,i)=>btn(cover(7-i),'book('+(7-i)+')','tile archive-tile'))+'</div>',store,notice:()=>list(true),board:()=>list(),calendar}
  if(!Object.hasOwn(views,page))page='home'
  $('nav').innerHTML=fmt(Object.keys(nav),k=>`<a class="${page===k?'active':''}" ${page===k?'aria-current="page"':''} href="#${k}">${nav[k]}</a>`)
  $('nav').classList.remove('show');$('#menu').setAttribute('aria-expanded','false')

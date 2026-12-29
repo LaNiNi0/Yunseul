@@ -189,3 +189,11 @@ input, textarea, form select { padding: 10px; border-radius: 7px; border: 1px so
   .member-profile .member-tags { font-size: 15px; }
   .member-info { gap: 8px 10px; grid-template-columns: minmax(80px, max-content) minmax(0, 1fr); }
 }
+
+/* Yearbook archive: show the actual full 2:3 covers, including their artwork and titles. */
+.archive-grid { align-items: stretch; }
+.archive-tile { width: 100%; }
+.archive-cover, .tile .archive-cover { display: block; width: 100%; height: auto; aspect-ratio: 2/3; object-fit: contain; border-radius: 4px; margin: 0; }
+.archive-upcoming { aspect-ratio: 2/3; border: 1px dashed #9bbdd1; border-radius: 4px; background: linear-gradient(160deg,#f6fbfe,#dceef7); color: var(--blue-deep); box-shadow: none; text-shadow: none; }
+.archive-upcoming > span { font-size: 13px; }
+.archive-upcoming > span:last-child { font-weight: 650; }
