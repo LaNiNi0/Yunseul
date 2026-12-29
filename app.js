@@ -97,20 +97,76 @@ const schedule=[
 ]
 const books=['해온의 사계','청춘, 우리','윤슬이 담은 해온','해온의 자취','한 해의 온도','해온, 그해의 기록','어제의 우리','우리의 계절']
 const shots=[
-[1,'봄이 한 발 먼저','27.03.16',0,'학교생활','별관 쪽은 벌써 분홍빛.'],
+["assets/gallery/photo-46.webp","벚꽃이 핀 해안 산책길","27.03.16",0,"학교생활","별관 쪽은 벌써 분홍빛."],
 [3,'수평선을 따라서','27.03.10',2,'자유작품','오늘도 하교는 조금 돌아서.'],
 [8,'눈 오던 날','27.01.12',5,'자유작품','소리가 다 사라진 오후.'],
 [5,'불이 켜지는 시간','26.11.21',0,'정기출사','해가 지고 나서도 한참을 서 있었다.'],
 [6,'마지막 손님','26.10.30',1,'축제','사진부 부스 마감 직전.'],
 [2,'여름의 끝','26.07.11',6,'정기출사','배 한 척이 지나갈 때까지.'],
-[4,'결승선 너머','26.05.15',1,'체육대회','다들 물 마시러 갔다.'],
+["assets/gallery/photo-52.webp","결승선을 지나며 웃는 학생","26.05.15",1,"체육대회","결승선에서 친구를 발견한 순간."],
 [7,'첫눈 같던 꽃비','26.04.10',2,'소풍','버스 오기 5분 전!'],
 [9,'마지막 종례','26.12.31',5,'학교생활','1학년 두 반이 함께 남긴 겨울방학식 단체 사진.'],
 [10,'사진부도 한 장!','26.10.30',6,'축제','해온제 부스 마감 후. '+A+', '+B+', '+C+'도 모처럼 카메라 앞에.'],
 [11,'뒤돌아본 순간','26.10.30',2,'축제','접이식 의자를 다 접고 나서야 불렀다. 구석에서 돌아보는 '+B+'.'],
-[12,'같은 자리, 1초 전','26.10.30',2,'축제','다 같이 바다를 보던 순간. 아직 아무도 뒤돌아보지 않았다.']]
+[12,'같은 자리, 1초 전','26.10.30',2,'축제','다 같이 바다를 보던 순간. 아직 아무도 뒤돌아보지 않았다.'],
+["assets/gallery/photo-40.webp","햇살이 물결치는 수영장","26.06.13",0,"자유작품",""],
+["assets/gallery/photo-41.webp","해 질 무렵 텅 빈 교실","26.04.20",0,"학교생활",""],
+["assets/gallery/photo-42.webp","아침빛이 비치는 방파제","27.03.07",0,"자유작품",""],
+["assets/gallery/photo-43.webp","푸른 저녁의 해온항","26.06.25",0,"자유작품",""],
+["assets/gallery/photo-44.webp","파도와 조약돌","26.07.11",0,"정기출사",""],
+["assets/gallery/photo-45.webp","비가 갠 바닷가 골목","26.07.08",0,"자유작품",""],
+["assets/gallery/photo-47.webp","공연 직전 대기 중인 학생","26.10.30",1,"축제",""],
+["assets/gallery/photo-48.webp","계단 창가에 앉아 있는 학생","26.04.23",1,"학교생활",""],
+["assets/gallery/photo-49.webp","비 오는 날 우산을 함께 쓴 학생들","26.06.25",1,"학교생활",""],
+["assets/gallery/photo-50.webp","골을 넣고 하이파이브하는 두 학생","26.05.15",1,"체육대회",""],
+["assets/gallery/photo-51.webp","꽃을 손질하며 웃는 꽃집 주인","26.03.28",1,"정기출사",""],
+["assets/gallery/photo-53.webp","교실 창가에서 친구와 웃는 학생","26.09.07",1,"학교생활",""],
+["assets/gallery/photo-54.webp","미술실에서 그림을 그리는 학생","26.11.06",1,"학교생활",""],
+["assets/gallery/photo-55.webp","바닷가에서 함께 뛰어오른 친구들","26.05.23",2,"정기출사",""],
+["assets/gallery/photo-56.webp","마지막 간식을 두고 웃는 친구들","26.06.17",2,"학교생활",""],
+["assets/gallery/photo-57.webp","사진 촬영에 끼어든 고양이","26.05.23",2,"정기출사",""],
+["assets/gallery/photo-58.webp","축제에서 인형을 얻은 친구들","26.10.30",2,"축제",""],
+["assets/gallery/photo-59.webp","카메라 앞에 손을 내민 학생과 웃는 친구들","26.04.15",2,"학교생활",""],
+["assets/gallery/photo-60.webp","종이비행기를 날리는 교실 풍경","26.05.07",2,"학교생활",""],
+["assets/gallery/photo-61.webp","카메라를 내려다보며 웃는 친구들","26.04.10",2,"소풍",""],
+["assets/gallery/photo-62.webp","석양이 물든 축제 부스 거리","26.10.30",0,"축제",""],
+["assets/gallery/photo-63.webp","계주에서 바통을 주고받는 학생들","26.05.15",1,"체육대회",""],
+["assets/gallery/photo-64.webp","체육대회 시작 전 운동장","26.05.15",0,"체육대회",""],
+["assets/gallery/photo-65.webp","경기를 마치고 물을 건네는 친구","26.05.15",1,"체육대회",""],
+["assets/gallery/photo-66.webp","관중석에서 바라본 체육대회","26.05.15",0,"체육대회",""],
+["assets/gallery/photo-67.webp","바다를 배경으로 불을 밝힌 해온제","26.10.30",0,"축제",""],
+["assets/gallery/photo-68.webp","고리 던지기 부스에서 장난치는 학생들","26.10.30",2,"축제",""],
+["assets/gallery/photo-69.webp","소품을 쓰고 함께 찍은 축제 즉석사진","26.10.30",2,"축제",""],
+["assets/gallery/photo-70.webp","줄다리기 중 웃음이 터진 학생들","26.05.15",2,"체육대회",""],
+["assets/gallery/photo-71.webp","해온제 무대에서 노래하는 학생","26.10.30",1,"축제",""],
+["assets/gallery/photo-72.webp","응원 도중 웃음이 터진 학생들","26.05.15",2,"체육대회",""],
+["assets/gallery/photo-73.webp","구슬 장신구를 만드는 학생들","26.10.30",1,"축제",""],
+["assets/gallery/photo-74.webp","윤슬 동아리 모집 부스","25.03.14",5,"학교생활",""],
+["assets/gallery/photo-75.webp","봄 소풍에서 함께 걷는 학생들","25.04.11",5,"소풍",""],
+["assets/gallery/photo-76.webp","연말 사진전에서 사진을 구경하는 학생들","25.12.23",5,"사진전",""],
+["assets/gallery/photo-77.webp","꽃다발과 함께 졸업식을 맞은 학생들","26.02.05",5,"졸업식",""],
+["assets/gallery/photo-78.webp","제주 해안을 바라보는 학생들","26.09.02",5,"수학여행",""],
+["assets/gallery/photo-79.webp","해변 정화 활동에 참여한 학생들","25.11.08",5,"학교생활",""],
+["assets/gallery/photo-80.webp","해온제 사진관을 준비하는 부원들","25.10.31",5,"축제",""],
+["assets/gallery/photo-81.webp","체육대회에서 우승을 기뻐하는 학생들","25.05.16",5,"체육대회",""],
+["assets/gallery/photo-82.webp","봄 정기 출사에서 사진을 찍는 학생들","26.03.28",5,"정기출사",""],
+["assets/gallery/photo-83.webp","도서관에서 책을 고르는 학생들","26.06.12",5,"학교생활",""],
+["assets/gallery/photo-84.webp","벚꽃 사이로 보이는 관람차","25.04.11",6,"소풍",""],
+["assets/gallery/photo-85.webp","출발대를 준비하는 손과 운동화","26.05.15",6,"체육대회",""],
+["assets/gallery/photo-86.webp","영종도의 갈매기와 물결","25.05.24",6,"정기출사",""],
+["assets/gallery/photo-87.webp","햇살이 내려앉은 사진전 전시 작품","26.12.22",6,"사진전",""],
+["assets/gallery/photo-88.webp","은행잎 아래 앉아 있는 교내 고양이","25.11.05",6,"학교생활",""],
+["assets/gallery/photo-89.webp","제주 현무암 해안과 파란 물결","26.09.02",6,"수학여행",""],
+["assets/gallery/photo-90.webp","무대 뒤에서 바라본 드럼과 조명","25.10.31",6,"축제",""],
+["assets/gallery/photo-91.webp","동아리실에서 카메라 초점을 점검하는 손","25.03.19",6,"학교생활",""],
+["assets/gallery/photo-92.webp","송도 센트럴파크의 단풍과 수면","25.10.25",6,"자유작품",""],
+["assets/gallery/photo-93.webp","입학식 준비를 마친 체육관","25.03.04",6,"학교생활",""]
+]
 // Explicit sale permissions. Publication consent alone does not authorize prints.
-const sales=[6,9,7,12,null,5,18,8,58,186,97,14]
+const sales=[6,9,7,12,null,5,18,8,58,186,97,14,7,4,9,14,6,10,null,null,18,22,null,21,null,19,13,24,32,8,11,13,17,24,5,27,12,39,25,64,31,38,28,44,3,9,7,null,29,4,11,14,8,8,5,8,6,13,8,15,7,1,6,2]
+const photoLikes=[61,24,17,41,103,23,71,28,86,176,143,96,35,27,43,56,39,48,67,54,62,47,21,66,58,58,49,73,84,33,38,36,75,68,29,79,46,106,79,128,72,89,65,92,12,19,22,32,67,16,25,29,30,30,13,33,17,58,28,48,21,8,20,10]
+const photoThreads={"0":[["초록형광펜","별관 가는 길 맞죠?"]],"4":[["초점이탈","이거 찍은 사람도 좀 찍어 주세요."],["버그퇴치중","시도해 봤는데 카메라 뺏겼습니다."]],"6":[["농구공어디감","그날 진짜 목소리 다 쉬었음ㅋㅋ"]],"9":[["초코우유파","올해 사진부 진짜 수고 많았어요!"],["부실문닫고가","다들 고마워~"]],"10":[["파란셔츠","왜 이 사진만 계속 보게 됨"],["온이수집가","ㅋㅋㅋㅋ"]],"11":[["심해잠수중","이것도 분위기 좋은데"]],"12":[["물결만보임","물빛 예쁘다..."],["바다수영중","오전 빛 들어올 때 찍었어."]],"15":[["하교후바다","여기 지나갈 때마다 이 색 기다림"],["필름한롤","인화했어요."]],"17":[["비오는날좋음","물웅덩이 반영 미쳤다"]],"19":[["파란셔츠","이거 분위기 너무 좋다"],["무슨렌즈쓰세요","인화는 안 되는구나ㅠㅠ"]],"20":[["소금빵좋아","이 장면 영화 같다"],["아이스티얼음만","친구랑 인화했음"]],"22":[["달고나필름","이 꽃집? 저번에 저도 지나갔어요"]],"26":[["매점줄세번째","아 마지막 하나가 원래 제일 맛있지ㅋㅋ"]],"27":[["고양이놓치지마","얘가 카메라 보는 표정ㅋㅋㅋ"],["버그퇴치중","오늘의 모델님입니다."],["필름한롤","귀여워서 인화할 거"]],"29":[["초점이탈","손부터 나오는 게 너무 웃김"]],"33":[["급식충전중","저 순간 진짜 거의 넘어질 뻔했는데 잘 나왔다"]],"37":[["창가자리원함","해온제 끝나고 집 갈 때 딱 이 느낌이었음"],["달빛필름","내년에도 열어주세요"]],"39":[["냠냠급식","표정들 뭐냐고ㅋㅋ"],["온기수집","친구랑 실물 인화 받았는데 진짜 예쁨"],["버그퇴치중","소품 정리는 꼭 부탁드립니다ㅋㅋ"]],"41":[["별관계단두칸","무대 다시 보고 싶다"]],"48":[["버스맨뒷자리","사진만 봐도 또 가고 싶음ㅠ"]],"57":[["필름한롤","겨울 햇빛까지 사진 같다"]],"58":[["고양이놓치지마","우리 학교 고양이 맞죠??"]],"60":[["무슨렌즈쓰세요","조명 색 너무 좋음"]]}
+const photoDislikes=i=>[1,4,9,10,11].includes(i)?(i===9?3:1):0
 const printable=i=>Number.isInteger(sales[i])
 const sold=i=>sales[i]+(db.orders||[]).reduce((total,t)=>total+(typeof t==='string'&&t.startsWith(number(i)+' ')?Number(t.split(' × ').pop())||0:0),0)
 const recent=shots.map((_,i)=>i).sort((a,b)=>shots[b][2].localeCompare(shots[a][2]))
@@ -864,7 +920,7 @@ const posts=[
    },
    {
     "nick": "온기수집",
-    "text": "갤러리 제목 '사진부도 한 장!' 맞지?",
+    "text": "갤러리 번호 YS-261030-10 맞지?",
     "likes": 8,
     "date": "2026.11.03",
     "time": "18:05"
@@ -2310,12 +2366,19 @@ let db={},key='yunseul-'+female
 try{db=JSON.parse(localStorage.getItem(key))||{}}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{alert('브라우저 저장이 제한되어 이번 화면에서만 유지됩니다.')}}
 const reactions=id=>db[id]||={comments:[],vote:0}
-function talk(id,items=[]){
- const d=reactions(id)
- return `<div class="row">${[1,-1].map(v=>btn((v===1?'♡ 좋아요 '+(82+Number(id.slice(1))*3):'싫어요 2').replace(/\d+$/,m=>+m+(d.vote===v)), "vote('"+id+"',"+v+")",d.vote===v?'chip on':'chip')).join('')} 댓글 ${items.length+d.comments.length}</div>${fmt([...items,...d.comments.map(v=>['나',v])],([a,b])=>`<div class="line"><small>${a}${a===C?' · 관리자':''}</small>${esc(b)}</div>`)}<form onsubmit="comment(event,'${id}')"><input name="msg" aria-label="댓글" maxlength="250" placeholder="댓글 쓰기" required><button class="solid">등록</button></form><p class="hint">내 댓글과 반응은 이 브라우저에만 저장됩니다.</p>`
+function photoStats(i){
+ const d=db['p'+i]||{},comments=photoThreads[i]||[]
+ return {likes:photoLikes[i]+(d.vote===1?1:0),dislikes:photoDislikes(i)+(d.vote===-1?1:0),comments:comments.length+(d.comments||[]).length}
 }
-function refresh(id){id[0]==='p'?photo(+id.slice(1)):post(+id.slice(1))}
-function vote(id,v){const d=reactions(id);d.vote=d.vote===v?0:v;save();refresh(id)}
+function talk(id,items=[]){
+ const d=reactions(id),i=+id.slice(1),stats=photoStats(i)
+ return `<div class="row photo-reactions">${[1,-1].map(v=>btn(v===1?'♡ 좋아요 '+stats.likes:'싫어요 '+stats.dislikes,"vote('"+id+"',"+v+")",d.vote===v?'chip on':'chip')).join('')}<span class="photo-comment-total">댓글 ${stats.comments}</span></div>${fmt([...items,...d.comments.map(v=>['나',v])],([a,b])=>`<div class="line"><small>${esc(a)}${a==='버그퇴치중'?' · 관리자':''}</small>${esc(b)}</div>`)}<form onsubmit="comment(event,'${id}')"><input name="msg" aria-label="댓글" maxlength="250" placeholder="댓글 쓰기" required><button class="solid">등록</button></form><p class="hint">내 댓글과 반응은 이 브라우저에만 저장됩니다.</p>`
+}
+function refresh(id){
+ if(id[0]==='p'){if(['#gallery','#home','#store',''].includes(location.hash))render();photo(+id.slice(1))}
+ else post(+id.slice(1))
+}
+function vote(id,v){const d=reactions(id),pos=modal.scrollTop;d.vote=d.vote===v?0:v;save();refresh(id);modal.scrollTop=pos}
 function comment(e,id){e.preventDefault();const m=e.target.msg.value.trim();if(m){reactions(id).comments.push(m);save();refresh(id);modal.scrollTop=modal.scrollHeight}}
 function noticeGo(page,event){
  if(page==='gallery'){
@@ -2393,7 +2456,7 @@ function post(i,notice=false){
  if(notice){showNotice(i);return}
  const p=posts[i]
  if(!p)return
- const media=p.photos?.length?`<div class="row board-related">${fmt(p.photos,j=>shots[j]?btn(`${esc(shots[j][1])} ↗`,`photo(${j})`):'')}</div>`:''
+ const media=p.photos?.length?`<div class="row board-related">${fmt(p.photos,j=>shots[j]?btn(`${number(j)} ↗`,`photo(${j})`):'')}</div>`:''
  pop(`<article class="board-detail"><h2>${esc(p.title)}</h2><div class="board-post-meta"><b>${esc(p.nick)}</b>${p.nick==='버그퇴치중'?'<span class="board-admin">관리자</span>':''}<time datetime="${p.date.replaceAll('.','-')}T${p.time}">${p.date} ${p.time}</time></div><div class="board-post-body">${esc(p.body)}</div>${media}${boardComments(i)}</article>`)
  modal.className='board-dialog'
 }
@@ -2409,27 +2472,43 @@ function list(notice=false,limit=null){
  return fmt(boardSortIds().slice(0,limit),i=>{const p=posts[i],s=boardStats(i);return btn(`<small>${p.date.slice(5)}</small><span class="home-board-title">${esc(p.title)}</span><span class="home-board-count">[${s.comments}]</span>`,`post(${i},false)`,'line home-board-line')})
 }
 const number=i=>'YS-'+shots[i][2].replaceAll('.','')+'-'+String(i+1).padStart(2,'0')
-function photo(i){
- const [img,t,d,k,ev,note]=shots[i]
- pop(`<small>${number(i)}　·　${ev}</small><h2>${t}</h2><a href="${art(img)}" download="${number(i)}.jpg"><img class="wide" alt="${t}" src="${art(img)}"></a><div class="spread">${btn(names[k]+' · 20'+d,'member('+k+')','')}${printable(i)?btn('누적 '+sold(i)+'장 · 인화 신청','order('+i+')'):'<small>전시 전용</small>'}</div><p>${note}</p>${i===10||i===11?'<div class="row">'+btn('다른 순간 보기','photo('+(21-i)+')')+btn('관련 게시글','post(0)')+'</div>':''}${talk('p'+i,i===4?[['익명','이거 찍은 사람도 좀 찍어 주세요.'],[C,'시도해 봤는데 카메라 뺏겼습니다.']]:[])}`)
+const shotImage=i=>typeof shots[i][0]==='string'?shots[i][0]:art(shots[i][0])
+const photoDate=i=>'20'+shots[i][2]
+const photoYear=i=>photoDate(i).slice(0,4)
+function photoCard(i,sale=false){
+ const s=shots[i],stats=photoStats(i)
+ return btn(`<img src="${shotImage(i)}" alt="${boardAttr(s[1])}" loading="lazy" decoding="async"><div class="photo-card-info"><span class="photo-id">${number(i)}</span><small class="photo-event">${esc(s[4])}</small><span class="photo-author">${esc(names[s[3]])}</span><time datetime="${photoDate(i).replaceAll('.','-')}">${photoDate(i)}</time><span class="photo-like" aria-label="좋아요 ${stats.likes}개">♡ ${stats.likes}</span>${sale?`<span class="photo-sale-count">누적 ${sold(i)}장</span>`:`<span class="photo-comment-count" aria-label="댓글 ${stats.comments}개">댓글 ${stats.comments}</span>`}</div>`,'photo('+i+')','tile photo-tile')
 }
-function tiles(ids){return `<div class="grid">${fmt(ids,i=>btn(`<img src="${art(shots[i][0])}" alt="${shots[i][1]}"><b>${shots[i][1]}</b><small>${names[shots[i][3]]}　·　${shots[i][2]}</small>`,'photo('+i+')','tile'))}</div>`}
-let person=-1,eventType='전체',sort=0
-function byMember(i){modal.close();person=i;eventType='전체';location.hash='#gallery';render()}
-const options=(arr,current)=>fmt(arr,(v,i)=>`<option value="${i}" ${i===current?'selected':''}>${v}</option>`)
+function photo(i){
+ if(!shots[i])return
+ const [img,t,d,k,ev,note]=shots[i]
+ pop(`<article class="photo-detail"><header class="photo-detail-head"><h2>${number(i)}</h2><div class="photo-detail-meta"><span>${esc(ev)}</span><time datetime="${photoDate(i).replaceAll('.','-')}">${photoDate(i)}</time>${btn(esc(names[k]),'member('+k+')','photo-author-link')}</div></header><img class="wide gallery-full" alt="${boardAttr(t)}" src="${shotImage(i)}"><div class="spread photo-detail-bottom">${printable(i)?`<small>누적 인화 ${sold(i)}장</small>`:'<small>전시 전용</small>'}${printable(i)?btn('인화 신청','order('+i+')'):''}</div>${note?`<p class="photo-caption">${esc(note)}</p>`:''}${i===10||i===11?'<div class="row">'+btn('다른 순간 보기','photo('+(21-i)+')')+btn('관련 게시글','post(0)')+'</div>':''}${talk('p'+i,photoThreads[i]||[])}</article>`)
+}
+function tiles(ids){return `<div class="grid gallery-grid">${fmt(ids,i=>photoCard(i))}</div>`}
+let person=-1,eventType='전체',sort=0,galleryYear='전체'
+function byMember(i){modal.close();person=i;eventType='전체';galleryYear='전체';location.hash='#gallery';render()}
+const options=(arr,current)=>fmt(arr,(v,i)=>`<option value="${i}" ${i===current?'selected':''}>${esc(v)}</option>`)
+const photoEvents=['전체',...new Set(shots.map(s=>s[4]))]
+const photoYears=['전체',...new Set(recent.map(photoYear))]
+const photoPeople=['모든 촬영자',...names]
+function photoFilter(yr,ev,p,handlers){
+ return `<select aria-label="연도별" onchange="${handlers[0]}=this.selectedOptions[0].text;render()">${options(photoYears,photoYears.indexOf(yr))}</select><select aria-label="행사별" onchange="${handlers[1]}=this.selectedOptions[0].text;render()">${options(photoEvents,photoEvents.indexOf(ev))}</select><select aria-label="촬영자" onchange="${handlers[2]}=this.value-1;render()">${options(photoPeople,p+1)}</select>`
+}
+function photoMatches(i,year,event,photographer){
+ return (+photographer<0||shots[i][3]===+photographer)&&(event==='전체'||event===shots[i][4])&&(year==='전체'||year===photoYear(i))
+}
 function gallery(){
- const events=['전체',...new Set(shots.map(s=>s[4]))]
- let ids=recent.filter(i=>(person<0||shots[i][3]===person)&&(eventType==='전체'||eventType===shots[i][4]))
- if(sort)ids.sort((a,b)=>score(b)-score(a))
- function score(i){const d=reactions('p'+i);return sort===1?3*i+(d.vote===1):d.comments.length+(i===4?2:0)}
- return `<div class="row"><select aria-label="행사별" onchange="eventType=this.selectedOptions[0].text;render()">${options(events,events.indexOf(eventType))}</select><select aria-label="촬영자" onchange="person=this.value-1;render()">${options(['모든 촬영자',...names],person+1)}</select><select aria-label="정렬" onchange="sort=+this.value;render()">${options(['최신순','인기순','댓글순'],sort)}</select></div>${ids.length?tiles(ids):'<p>아직 등록된 사진이 없습니다.</p>'+btn('전체 보기','byMember(-1)')}`
+ let ids=recent.filter(i=>photoMatches(i,galleryYear,eventType,person))
+ if(sort===1)ids.sort((a,b)=>photoStats(b).likes-photoStats(a).likes)
+ if(sort===2)ids.sort((a,b)=>photoStats(b).comments-photoStats(a).comments)
+ return `<div class="row photo-filter">${photoFilter(galleryYear,eventType,person,['galleryYear','eventType','person'])}<select aria-label="정렬" onchange="sort=+this.value;render()">${options(['최신순','좋아요순','댓글순'],sort)}</select></div><p class="photo-result-count">사진 ${ids.length}장</p>${ids.length?tiles(ids):'<p>아직 등록된 사진이 없습니다.</p>'+btn('전체 보기','byMember(-1)')}`
 }
 function cover(i){
  const year=2020+i
  return i<7?`<img class="archive-cover" src="assets/yearbooks/${year}.webp" width="960" height="1440" alt="${year}년 윤슬 연간사진집 《${books[i]}》 표지" loading="lazy" decoding="async">`:`<span class="cover archive-upcoming"><span>YUNSEUL　/　${year}</span><strong>${books[i]}</strong><span>발간 예정</span></span>`
 }
 function book(i){pop(`<div style="max-width:290px;margin:auto">${cover(i)}</div><p>${i===7?'2027년 12월 발간 예정 · 올해의 이야기를 담아가는 중입니다.':(2020+i)+'년 12월 발간 · 윤슬 연간사진집'}</p>${i===7?'':btn('사진집 신청','order('+(shots.length+i)+')')}`)}
-const products=[...shots.map((s,i)=>number(i)+' '+s[1]),...books.slice(0,7).map((v,i)=>(2020+i)+' '+v)]
+const products=[...shots.map((s,i)=>number(i)+' · '+names[s[3]]),...books.slice(0,7).map((v,i)=>(2020+i)+' '+v)]
 const eligible=i=>Number.isInteger(i)&&i>=0&&i<products.length&&(i>=shots.length||printable(i))
 function order(i=0){
  if(!eligible(i))return
@@ -2438,15 +2517,23 @@ function order(i=0){
 function submitOrder(e){e.preventDefault();const f=e.target,i=Number(f.elements.namedItem('item').value),qty=Number(f.qty.value)
  if(!eligible(i)||!Number.isInteger(qty)||qty<1||qty>20)return
  ;(db.orders||=[]).push(products[i]+' × '+qty);save();modal.close();location.hash='#store';render()}
-let bestselling=true
+let bestselling=true,storeYear='전체',storeEvent='전체',storePerson=-1
+function orderLabel(t){
+ if(typeof t!=='string')return ''
+ const m=t.match(/^(YS-\d{6}-\d+)\s.*?\s×\s(\d+)$/)
+ if(!m)return t
+ const i=shots.findIndex((_,j)=>number(j)===m[1])
+ return i<0?t:m[1]+' · '+names[shots[i][3]]+' × '+m[2]
+}
 function store(){
- const ids=recent.filter(printable)
+ const ids=recent.filter(i=>printable(i)&&photoMatches(i,storeYear,storeEvent,storePerson))
  if(bestselling)ids.sort((a,b)=>sold(b)-sold(a))
  return `<p>사진에 나온 모두가 판매에 동의한 컷만 인화합니다. 구매자는 비공개이며 수량은 누적 인화 매수입니다.</p>
- <div class="row">${btn('판매순','bestselling=true;render()',bestselling?'chip on':'chip')}${btn('최신순','bestselling=false;render()',bestselling?'chip':'chip on')}${btn('연간사진집 보기',"location.hash='archive'")}</div>
- <div class="grid">${fmt(ids,i=>`<article>${btn('<img alt="'+shots[i][1]+'" src="'+art(shots[i][0])+'"><small>'+number(i)+' · '+shots[i][4]+'</small><b>'+shots[i][1]+'</b>','photo('+i+')','tile')}<div class="row" style="margin-top:10px">${btn(sold(i)+'장 · 인화 신청','order('+i+')','chip on')}</div></article>`)}</div>
+ <div class="row photo-filter">${photoFilter(storeYear,storeEvent,storePerson,['storeYear','storeEvent','storePerson'])}${btn('판매순','bestselling=true;render()',bestselling?'chip on':'chip')}${btn('최신순','bestselling=false;render()',bestselling?'chip':'chip on')}${btn('연간사진집 보기',"location.hash='archive'")}</div>
+ <p class="photo-result-count">인화 가능 사진 ${ids.length}장</p>${ids.length?`<div class="grid gallery-grid store-grid">${fmt(ids,i=>`<article>${photoCard(i,true)}<button type="button" class="chip on photo-order-button" onclick="order(${i})">인화 신청</button></article>`)}</div>`:'<p>조건에 맞는 사진이 없습니다.</p>'}
  <p class="hint">전시 전용 사진은 신청할 수 없습니다. 수익은 인화비와 윤슬 운영비로 사용합니다.</p>
- <section><h2>내 신청서</h2><p class="hint">모의 신청과 취소는 이 브라우저의 인화 수량에만 반영됩니다. 실제 결제는 없습니다.</p>${fmt(db.orders||[],(t,i)=>`<div class="spread">${esc(t)}${btn('취소','db.orders.splice('+i+',1);save();render()')}</div>`)}</section>`}
+ <section><h2>내 신청서</h2><p class="hint">모의 신청과 취소는 이 브라우저의 인화 수량에만 반영됩니다. 실제 결제는 없습니다.</p>${fmt(db.orders||[],(t,i)=>`<div class="spread">${esc(orderLabel(t))}${btn('취소','db.orders.splice('+i+',1);save();render()')}</div>`)}</section>`
+}
 function calendar(){
  return `<article class="schedule-sheet"><header class="schedule-banner"><div class="schedule-banner-copy"><span>해온고등학교 사진부 윤슬</span><h2>2027학년도 연간 일정</h2><p>2027.03. — 2028.02.</p></div><div class="schedule-sea" aria-hidden="true"><i></i></div></header><div class="schedule-months">${fmt(schedule,([month,...events])=>`<section class="schedule-month"><h3>${month}</h3><ul>${fmt(events,v=>{const at=v.indexOf(' '),date=v.slice(0,at),label=v.slice(at+1);return `<li${label.includes('윤슬')||label.includes('사진집 발간')||label.includes('즉석사진관')?' class="club-event"':''}><span>${esc(date)}</span><span>${esc(label)}</span></li>`})}</ul></section>`)}</div><footer class="schedule-footer"><span>윤슬 · 해온고등학교 사진부</span><span>※ 일정은 학교 사정에 따라 변경될 수 있습니다.</span></footer></article>`
 }

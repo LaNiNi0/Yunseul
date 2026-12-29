@@ -329,3 +329,35 @@ input, textarea, form select { padding: 10px; border-radius: 7px; border: 1px so
  .board-comment-actions { flex-wrap: wrap; }
  .board-comment-actions button { margin-left: auto; }
 }
+
+/* Gallery and print catalogue: image-first, no displayed creative titles. */
+.gallery-grid { gap: 16px; }
+.gallery-grid .photo-tile { width: 100%; min-width: 0; padding: 9px; }
+.gallery-grid .photo-tile img { aspect-ratio: 3/2; margin: 0 0 10px; object-fit: cover; }
+.photo-card-info { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 5px 7px; font-size: 12px; padding: 0 2px 3px; }
+.photo-card-info small { margin: 0; }
+.photo-id { color: var(--ink, #193a52); font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.photo-event { color: #527385; text-align: right; font-size: 11px; }
+.photo-author { font-weight: 600; overflow-wrap: anywhere; }
+.photo-card-info time { color: #627c8b; font-size: 11px; font-variant-numeric: tabular-nums; }
+.photo-like { color: #126d95; font-variant-numeric: tabular-nums; font-weight: 600; }
+.photo-comment-count, .photo-sale-count { text-align: right; color: #526f80; font-size: 11px; font-variant-numeric: tabular-nums; }
+.photo-sale-count { font-weight: 600; color: #126d95; }
+.photo-result-count { color: #526f80; font-size: 13px; margin: 16px 0 10px; }
+.photo-filter { flex-wrap: wrap; }
+.photo-detail-head h2 { font-size: 19px; font-variant-numeric: tabular-nums; margin: 0 0 8px; }
+.photo-detail-meta { display: flex; flex-wrap: wrap; gap: 7px 15px; align-items: center; color: #596e7b; font-size: 13px; margin-bottom: 14px; }
+.photo-author-link { padding: 0; background: transparent; color: #076ca5; font-weight: 600; border: 0; text-decoration: underline; text-underline-offset: 3px; }
+.gallery-full { display: block; width: 100%; object-fit: contain; aspect-ratio: auto; max-height: 65vh; background: #f2f5f7; }
+.photo-detail-bottom { margin: 12px 0; }
+.photo-reactions { margin-top: 12px; flex-wrap: wrap; }
+.photo-comment-total { color: #526f80; font-size: 13px; }
+.photo-order-button { width: 100%; margin-top: 8px; }
+@media(max-width: 600px) {
+ .gallery-grid { gap: 10px; }
+ .gallery-grid .photo-tile { padding: 5px; }
+ .gallery-grid .photo-tile img { margin-bottom: 7px; }
+ .photo-card-info { font-size: 11px; gap: 4px 3px; }
+ .photo-id { font-size: 10px; }
+ .photo-event, .photo-card-info time, .photo-comment-count, .photo-sale-count { font-size: 10px; }
+}
